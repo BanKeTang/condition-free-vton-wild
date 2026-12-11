@@ -1,0 +1,21 @@
+# Evaluation and analysis
+numpy
+pandas
+scipy
+pillow
+opencv-python
+scikit-image
+torch
+torchvision
+transformers
+lpips
+insightface
+onnxruntime-gpu
+torch-fidelity
+ultralytics
+tabulate
+# Inference with the editing models
+diffusers>=0.36
+accelerate
+peft
+safetensors

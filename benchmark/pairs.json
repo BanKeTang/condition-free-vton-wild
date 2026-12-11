@@ -1,0 +1,5589 @@
+{
+ "description": "Benchmark pairs used in the paper. Paths are relative to DATA_ROOT.",
+ "seed": 42,
+ "studio": {
+  "n_pairs": 512,
+  "note": "VITON-HD: person image, target garment, and a reference image of a different model wearing the target garment (used for SSIM/LPIPS/FID).",
+  "pairs": [
+   {
+    "id": 0,
+    "person": "zalando-hd-resized/train/image/07759_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00913_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00913_00.jpg"
+   },
+   {
+    "id": 1,
+    "person": "zalando-hd-resized/train/image/10102_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01873_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01873_00.jpg"
+   },
+   {
+    "id": 2,
+    "person": "zalando-hd-resized/train/image/11049_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08698_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08698_00.jpg"
+   },
+   {
+    "id": 3,
+    "person": "zalando-hd-resized/train/image/07996_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03481_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03481_00.jpg"
+   },
+   {
+    "id": 4,
+    "person": "zalando-hd-resized/train/image/02441_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04177_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04177_00.jpg"
+   },
+   {
+    "id": 5,
+    "person": "zalando-hd-resized/train/image/01329_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04978_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04978_00.jpg"
+   },
+   {
+    "id": 6,
+    "person": "zalando-hd-resized/train/image/03449_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07455_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07455_00.jpg"
+   },
+   {
+    "id": 7,
+    "person": "zalando-hd-resized/train/image/00214_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09687_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09687_00.jpg"
+   },
+   {
+    "id": 8,
+    "person": "zalando-hd-resized/train/image/02386_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08456_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08456_00.jpg"
+   },
+   {
+    "id": 9,
+    "person": "zalando-hd-resized/train/image/08191_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02144_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02144_00.jpg"
+   },
+   {
+    "id": 10,
+    "person": "zalando-hd-resized/train/image/11834_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08037_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08037_00.jpg"
+   },
+   {
+    "id": 11,
+    "person": "zalando-hd-resized/train/image/03287_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01680_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01680_00.jpg"
+   },
+   {
+    "id": 12,
+    "person": "zalando-hd-resized/train/image/01269_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04114_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04114_00.jpg"
+   },
+   {
+    "id": 13,
+    "person": "zalando-hd-resized/train/image/00319_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07896_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07896_00.jpg"
+   },
+   {
+    "id": 14,
+    "person": "zalando-hd-resized/train/image/14077_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12581_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12581_00.jpg"
+   },
+   {
+    "id": 15,
+    "person": "zalando-hd-resized/train/image/08086_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05950_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05950_00.jpg"
+   },
+   {
+    "id": 16,
+    "person": "zalando-hd-resized/train/image/00652_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12553_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12553_00.jpg"
+   },
+   {
+    "id": 17,
+    "person": "zalando-hd-resized/train/image/05247_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08838_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08838_00.jpg"
+   },
+   {
+    "id": 18,
+    "person": "zalando-hd-resized/train/image/13453_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13909_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13909_00.jpg"
+   },
+   {
+    "id": 19,
+    "person": "zalando-hd-resized/train/image/07928_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03359_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03359_00.jpg"
+   },
+   {
+    "id": 20,
+    "person": "zalando-hd-resized/train/image/01866_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00779_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00779_00.jpg"
+   },
+   {
+    "id": 21,
+    "person": "zalando-hd-resized/train/image/00927_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09362_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09362_00.jpg"
+   },
+   {
+    "id": 22,
+    "person": "zalando-hd-resized/train/image/10332_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07664_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07664_00.jpg"
+   },
+   {
+    "id": 23,
+    "person": "zalando-hd-resized/train/image/11411_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12397_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12397_00.jpg"
+   },
+   {
+    "id": 24,
+    "person": "zalando-hd-resized/train/image/04970_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09322_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09322_00.jpg"
+   },
+   {
+    "id": 25,
+    "person": "zalando-hd-resized/train/image/01241_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08323_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08323_00.jpg"
+   },
+   {
+    "id": 26,
+    "person": "zalando-hd-resized/train/image/11228_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01174_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01174_00.jpg"
+   },
+   {
+    "id": 27,
+    "person": "zalando-hd-resized/train/image/10638_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14454_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14454_00.jpg"
+   },
+   {
+    "id": 28,
+    "person": "zalando-hd-resized/train/image/04776_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04602_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04602_00.jpg"
+   },
+   {
+    "id": 29,
+    "person": "zalando-hd-resized/train/image/00527_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10676_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10676_00.jpg"
+   },
+   {
+    "id": 30,
+    "person": "zalando-hd-resized/train/image/11798_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04172_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04172_00.jpg"
+   },
+   {
+    "id": 31,
+    "person": "zalando-hd-resized/train/image/11255_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02124_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02124_00.jpg"
+   },
+   {
+    "id": 32,
+    "person": "zalando-hd-resized/train/image/04578_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05353_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05353_00.jpg"
+   },
+   {
+    "id": 33,
+    "person": "zalando-hd-resized/train/image/04399_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07114_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07114_00.jpg"
+   },
+   {
+    "id": 34,
+    "person": "zalando-hd-resized/train/image/02361_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01972_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01972_00.jpg"
+   },
+   {
+    "id": 35,
+    "person": "zalando-hd-resized/train/image/07093_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12322_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12322_00.jpg"
+   },
+   {
+    "id": 36,
+    "person": "zalando-hd-resized/train/image/11880_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01080_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01080_00.jpg"
+   },
+   {
+    "id": 37,
+    "person": "zalando-hd-resized/train/image/07327_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04910_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04910_00.jpg"
+   },
+   {
+    "id": 38,
+    "person": "zalando-hd-resized/train/image/08468_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08824_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08824_00.jpg"
+   },
+   {
+    "id": 39,
+    "person": "zalando-hd-resized/train/image/06033_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00070_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00070_00.jpg"
+   },
+   {
+    "id": 40,
+    "person": "zalando-hd-resized/train/image/09686_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10299_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10299_00.jpg"
+   },
+   {
+    "id": 41,
+    "person": "zalando-hd-resized/train/image/12669_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13206_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13206_00.jpg"
+   },
+   {
+    "id": 42,
+    "person": "zalando-hd-resized/train/image/10542_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13165_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13165_00.jpg"
+   },
+   {
+    "id": 43,
+    "person": "zalando-hd-resized/train/image/08933_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10276_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10276_00.jpg"
+   },
+   {
+    "id": 44,
+    "person": "zalando-hd-resized/train/image/03383_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12183_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12183_00.jpg"
+   },
+   {
+    "id": 45,
+    "person": "zalando-hd-resized/train/image/00439_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04363_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04363_00.jpg"
+   },
+   {
+    "id": 46,
+    "person": "zalando-hd-resized/train/image/06810_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06876_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06876_00.jpg"
+   },
+   {
+    "id": 47,
+    "person": "zalando-hd-resized/train/image/03154_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01380_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01380_00.jpg"
+   },
+   {
+    "id": 48,
+    "person": "zalando-hd-resized/train/image/09516_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02156_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02156_00.jpg"
+   },
+   {
+    "id": 49,
+    "person": "zalando-hd-resized/train/image/06231_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03132_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03132_00.jpg"
+   },
+   {
+    "id": 50,
+    "person": "zalando-hd-resized/train/image/01276_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08425_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08425_00.jpg"
+   },
+   {
+    "id": 51,
+    "person": "zalando-hd-resized/train/image/06847_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02745_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02745_00.jpg"
+   },
+   {
+    "id": 52,
+    "person": "zalando-hd-resized/train/image/02051_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13161_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13161_00.jpg"
+   },
+   {
+    "id": 53,
+    "person": "zalando-hd-resized/train/image/02536_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09503_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09503_00.jpg"
+   },
+   {
+    "id": 54,
+    "person": "zalando-hd-resized/train/image/12890_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14036_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14036_00.jpg"
+   },
+   {
+    "id": 55,
+    "person": "zalando-hd-resized/train/image/09786_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05315_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05315_00.jpg"
+   },
+   {
+    "id": 56,
+    "person": "zalando-hd-resized/train/image/12907_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11129_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11129_00.jpg"
+   },
+   {
+    "id": 57,
+    "person": "zalando-hd-resized/train/image/04081_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04888_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04888_00.jpg"
+   },
+   {
+    "id": 58,
+    "person": "zalando-hd-resized/train/image/05657_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08226_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08226_00.jpg"
+   },
+   {
+    "id": 59,
+    "person": "zalando-hd-resized/train/image/06689_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11376_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11376_00.jpg"
+   },
+   {
+    "id": 60,
+    "person": "zalando-hd-resized/train/image/03980_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05771_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05771_00.jpg"
+   },
+   {
+    "id": 61,
+    "person": "zalando-hd-resized/train/image/11566_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12416_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12416_00.jpg"
+   },
+   {
+    "id": 62,
+    "person": "zalando-hd-resized/train/image/11773_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07343_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07343_00.jpg"
+   },
+   {
+    "id": 63,
+    "person": "zalando-hd-resized/train/image/11833_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07803_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07803_00.jpg"
+   },
+   {
+    "id": 64,
+    "person": "zalando-hd-resized/train/image/14460_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03599_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03599_00.jpg"
+   },
+   {
+    "id": 65,
+    "person": "zalando-hd-resized/train/image/02411_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04050_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04050_00.jpg"
+   },
+   {
+    "id": 66,
+    "person": "zalando-hd-resized/train/image/05709_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08182_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08182_00.jpg"
+   },
+   {
+    "id": 67,
+    "person": "zalando-hd-resized/train/image/06702_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04222_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04222_00.jpg"
+   },
+   {
+    "id": 68,
+    "person": "zalando-hd-resized/train/image/13111_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09982_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09982_00.jpg"
+   },
+   {
+    "id": 69,
+    "person": "zalando-hd-resized/train/image/01136_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12392_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12392_00.jpg"
+   },
+   {
+    "id": 70,
+    "person": "zalando-hd-resized/train/image/08857_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10690_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10690_00.jpg"
+   },
+   {
+    "id": 71,
+    "person": "zalando-hd-resized/train/image/10144_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11558_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11558_00.jpg"
+   },
+   {
+    "id": 72,
+    "person": "zalando-hd-resized/train/image/04431_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07174_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07174_00.jpg"
+   },
+   {
+    "id": 73,
+    "person": "zalando-hd-resized/train/image/05024_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11238_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11238_00.jpg"
+   },
+   {
+    "id": 74,
+    "person": "zalando-hd-resized/train/image/00800_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00794_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00794_00.jpg"
+   },
+   {
+    "id": 75,
+    "person": "zalando-hd-resized/train/image/01369_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05975_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05975_00.jpg"
+   },
+   {
+    "id": 76,
+    "person": "zalando-hd-resized/train/image/05037_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08216_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08216_00.jpg"
+   },
+   {
+    "id": 77,
+    "person": "zalando-hd-resized/train/image/10747_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03538_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03538_00.jpg"
+   },
+   {
+    "id": 78,
+    "person": "zalando-hd-resized/train/image/13720_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05523_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05523_00.jpg"
+   },
+   {
+    "id": 79,
+    "person": "zalando-hd-resized/train/image/11899_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04402_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04402_00.jpg"
+   },
+   {
+    "id": 80,
+    "person": "zalando-hd-resized/train/image/04152_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00718_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00718_00.jpg"
+   },
+   {
+    "id": 81,
+    "person": "zalando-hd-resized/train/image/08103_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12108_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12108_00.jpg"
+   },
+   {
+    "id": 82,
+    "person": "zalando-hd-resized/train/image/11357_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11385_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11385_00.jpg"
+   },
+   {
+    "id": 83,
+    "person": "zalando-hd-resized/train/image/01526_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05803_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05803_00.jpg"
+   },
+   {
+    "id": 84,
+    "person": "zalando-hd-resized/train/image/00949_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00465_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00465_00.jpg"
+   },
+   {
+    "id": 85,
+    "person": "zalando-hd-resized/train/image/08914_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11271_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11271_00.jpg"
+   },
+   {
+    "id": 86,
+    "person": "zalando-hd-resized/train/image/05816_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07251_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07251_00.jpg"
+   },
+   {
+    "id": 87,
+    "person": "zalando-hd-resized/train/image/04872_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07948_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07948_00.jpg"
+   },
+   {
+    "id": 88,
+    "person": "zalando-hd-resized/train/image/02050_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14353_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14353_00.jpg"
+   },
+   {
+    "id": 89,
+    "person": "zalando-hd-resized/train/image/04943_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09991_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09991_00.jpg"
+   },
+   {
+    "id": 90,
+    "person": "zalando-hd-resized/train/image/00405_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14119_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14119_00.jpg"
+   },
+   {
+    "id": 91,
+    "person": "zalando-hd-resized/train/image/04384_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03666_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03666_00.jpg"
+   },
+   {
+    "id": 92,
+    "person": "zalando-hd-resized/train/image/13986_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03172_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03172_00.jpg"
+   },
+   {
+    "id": 93,
+    "person": "zalando-hd-resized/train/image/11187_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07515_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07515_00.jpg"
+   },
+   {
+    "id": 94,
+    "person": "zalando-hd-resized/train/image/11393_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07959_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07959_00.jpg"
+   },
+   {
+    "id": 95,
+    "person": "zalando-hd-resized/train/image/00100_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01896_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01896_00.jpg"
+   },
+   {
+    "id": 96,
+    "person": "zalando-hd-resized/train/image/11945_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13267_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13267_00.jpg"
+   },
+   {
+    "id": 97,
+    "person": "zalando-hd-resized/train/image/13927_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09880_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09880_00.jpg"
+   },
+   {
+    "id": 98,
+    "person": "zalando-hd-resized/train/image/14335_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09313_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09313_00.jpg"
+   },
+   {
+    "id": 99,
+    "person": "zalando-hd-resized/train/image/12058_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09202_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09202_00.jpg"
+   },
+   {
+    "id": 100,
+    "person": "zalando-hd-resized/train/image/10018_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01038_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01038_00.jpg"
+   },
+   {
+    "id": 101,
+    "person": "zalando-hd-resized/train/image/13310_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02453_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02453_00.jpg"
+   },
+   {
+    "id": 102,
+    "person": "zalando-hd-resized/train/image/11538_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08736_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08736_00.jpg"
+   },
+   {
+    "id": 103,
+    "person": "zalando-hd-resized/train/image/00029_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12052_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12052_00.jpg"
+   },
+   {
+    "id": 104,
+    "person": "zalando-hd-resized/train/image/03866_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03426_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03426_00.jpg"
+   },
+   {
+    "id": 105,
+    "person": "zalando-hd-resized/train/image/04386_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11844_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11844_00.jpg"
+   },
+   {
+    "id": 106,
+    "person": "zalando-hd-resized/train/image/14062_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06980_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06980_00.jpg"
+   },
+   {
+    "id": 107,
+    "person": "zalando-hd-resized/train/image/00692_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11090_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11090_00.jpg"
+   },
+   {
+    "id": 108,
+    "person": "zalando-hd-resized/train/image/03725_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05082_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05082_00.jpg"
+   },
+   {
+    "id": 109,
+    "person": "zalando-hd-resized/train/image/08458_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03188_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03188_00.jpg"
+   },
+   {
+    "id": 110,
+    "person": "zalando-hd-resized/train/image/12330_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09329_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09329_00.jpg"
+   },
+   {
+    "id": 111,
+    "person": "zalando-hd-resized/train/image/10710_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03648_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03648_00.jpg"
+   },
+   {
+    "id": 112,
+    "person": "zalando-hd-resized/train/image/04816_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07463_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07463_00.jpg"
+   },
+   {
+    "id": 113,
+    "person": "zalando-hd-resized/train/image/10107_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07464_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07464_00.jpg"
+   },
+   {
+    "id": 114,
+    "person": "zalando-hd-resized/train/image/08600_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09514_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09514_00.jpg"
+   },
+   {
+    "id": 115,
+    "person": "zalando-hd-resized/train/image/05846_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02947_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02947_00.jpg"
+   },
+   {
+    "id": 116,
+    "person": "zalando-hd-resized/train/image/07812_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11195_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11195_00.jpg"
+   },
+   {
+    "id": 117,
+    "person": "zalando-hd-resized/train/image/10800_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12360_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12360_00.jpg"
+   },
+   {
+    "id": 118,
+    "person": "zalando-hd-resized/train/image/05081_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03417_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03417_00.jpg"
+   },
+   {
+    "id": 119,
+    "person": "zalando-hd-resized/train/image/00495_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13157_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13157_00.jpg"
+   },
+   {
+    "id": 120,
+    "person": "zalando-hd-resized/train/image/11579_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12260_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12260_00.jpg"
+   },
+   {
+    "id": 121,
+    "person": "zalando-hd-resized/train/image/09666_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07982_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07982_00.jpg"
+   },
+   {
+    "id": 122,
+    "person": "zalando-hd-resized/train/image/02210_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06177_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06177_00.jpg"
+   },
+   {
+    "id": 123,
+    "person": "zalando-hd-resized/train/image/04202_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11656_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11656_00.jpg"
+   },
+   {
+    "id": 124,
+    "person": "zalando-hd-resized/train/image/04264_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14185_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14185_00.jpg"
+   },
+   {
+    "id": 125,
+    "person": "zalando-hd-resized/train/image/09971_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09229_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09229_00.jpg"
+   },
+   {
+    "id": 126,
+    "person": "zalando-hd-resized/train/image/10441_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04166_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04166_00.jpg"
+   },
+   {
+    "id": 127,
+    "person": "zalando-hd-resized/train/image/14221_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06351_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06351_00.jpg"
+   },
+   {
+    "id": 128,
+    "person": "zalando-hd-resized/train/image/11657_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05000_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05000_00.jpg"
+   },
+   {
+    "id": 129,
+    "person": "zalando-hd-resized/train/image/04153_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11882_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11882_00.jpg"
+   },
+   {
+    "id": 130,
+    "person": "zalando-hd-resized/train/image/06292_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01793_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01793_00.jpg"
+   },
+   {
+    "id": 131,
+    "person": "zalando-hd-resized/train/image/00076_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02468_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02468_00.jpg"
+   },
+   {
+    "id": 132,
+    "person": "zalando-hd-resized/train/image/10701_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13862_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13862_00.jpg"
+   },
+   {
+    "id": 133,
+    "person": "zalando-hd-resized/train/image/13200_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02381_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02381_00.jpg"
+   },
+   {
+    "id": 134,
+    "person": "zalando-hd-resized/train/image/04160_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00355_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00355_00.jpg"
+   },
+   {
+    "id": 135,
+    "person": "zalando-hd-resized/train/image/12040_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04233_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04233_00.jpg"
+   },
+   {
+    "id": 136,
+    "person": "zalando-hd-resized/train/image/05620_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06588_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06588_00.jpg"
+   },
+   {
+    "id": 137,
+    "person": "zalando-hd-resized/train/image/06398_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06234_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06234_00.jpg"
+   },
+   {
+    "id": 138,
+    "person": "zalando-hd-resized/train/image/03080_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14102_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14102_00.jpg"
+   },
+   {
+    "id": 139,
+    "person": "zalando-hd-resized/train/image/04322_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14643_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14643_00.jpg"
+   },
+   {
+    "id": 140,
+    "person": "zalando-hd-resized/train/image/01649_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12996_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12996_00.jpg"
+   },
+   {
+    "id": 141,
+    "person": "zalando-hd-resized/train/image/05795_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06275_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06275_00.jpg"
+   },
+   {
+    "id": 142,
+    "person": "zalando-hd-resized/train/image/08860_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09131_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09131_00.jpg"
+   },
+   {
+    "id": 143,
+    "person": "zalando-hd-resized/train/image/01091_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00691_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00691_00.jpg"
+   },
+   {
+    "id": 144,
+    "person": "zalando-hd-resized/train/image/13183_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13534_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13534_00.jpg"
+   },
+   {
+    "id": 145,
+    "person": "zalando-hd-resized/train/image/11107_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01811_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01811_00.jpg"
+   },
+   {
+    "id": 146,
+    "person": "zalando-hd-resized/train/image/14038_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10705_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10705_00.jpg"
+   },
+   {
+    "id": 147,
+    "person": "zalando-hd-resized/train/image/09420_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13148_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13148_00.jpg"
+   },
+   {
+    "id": 148,
+    "person": "zalando-hd-resized/train/image/08469_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08553_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08553_00.jpg"
+   },
+   {
+    "id": 149,
+    "person": "zalando-hd-resized/train/image/13182_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06244_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06244_00.jpg"
+   },
+   {
+    "id": 150,
+    "person": "zalando-hd-resized/train/image/08602_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06005_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06005_00.jpg"
+   },
+   {
+    "id": 151,
+    "person": "zalando-hd-resized/train/image/10421_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01156_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01156_00.jpg"
+   },
+   {
+    "id": 152,
+    "person": "zalando-hd-resized/train/image/12906_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01570_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01570_00.jpg"
+   },
+   {
+    "id": 153,
+    "person": "zalando-hd-resized/train/image/02043_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03253_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03253_00.jpg"
+   },
+   {
+    "id": 154,
+    "person": "zalando-hd-resized/train/image/04038_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02454_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02454_00.jpg"
+   },
+   {
+    "id": 155,
+    "person": "zalando-hd-resized/train/image/02634_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08423_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08423_00.jpg"
+   },
+   {
+    "id": 156,
+    "person": "zalando-hd-resized/train/image/04113_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03987_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03987_00.jpg"
+   },
+   {
+    "id": 157,
+    "person": "zalando-hd-resized/train/image/02074_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06086_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06086_00.jpg"
+   },
+   {
+    "id": 158,
+    "person": "zalando-hd-resized/train/image/06228_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11109_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11109_00.jpg"
+   },
+   {
+    "id": 159,
+    "person": "zalando-hd-resized/train/image/05579_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13782_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13782_00.jpg"
+   },
+   {
+    "id": 160,
+    "person": "zalando-hd-resized/train/image/06899_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02513_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02513_00.jpg"
+   },
+   {
+    "id": 161,
+    "person": "zalando-hd-resized/train/image/12512_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03807_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03807_00.jpg"
+   },
+   {
+    "id": 162,
+    "person": "zalando-hd-resized/train/image/09376_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13290_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13290_00.jpg"
+   },
+   {
+    "id": 163,
+    "person": "zalando-hd-resized/train/image/04656_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05305_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05305_00.jpg"
+   },
+   {
+    "id": 164,
+    "person": "zalando-hd-resized/train/image/10728_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02316_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02316_00.jpg"
+   },
+   {
+    "id": 165,
+    "person": "zalando-hd-resized/train/image/03780_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08787_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08787_00.jpg"
+   },
+   {
+    "id": 166,
+    "person": "zalando-hd-resized/train/image/01142_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14599_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14599_00.jpg"
+   },
+   {
+    "id": 167,
+    "person": "zalando-hd-resized/train/image/04594_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02161_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02161_00.jpg"
+   },
+   {
+    "id": 168,
+    "person": "zalando-hd-resized/train/image/12291_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03425_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03425_00.jpg"
+   },
+   {
+    "id": 169,
+    "person": "zalando-hd-resized/train/image/12237_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08017_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08017_00.jpg"
+   },
+   {
+    "id": 170,
+    "person": "zalando-hd-resized/train/image/01614_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03908_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03908_00.jpg"
+   },
+   {
+    "id": 171,
+    "person": "zalando-hd-resized/train/image/06780_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10281_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10281_00.jpg"
+   },
+   {
+    "id": 172,
+    "person": "zalando-hd-resized/train/image/07254_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00181_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00181_00.jpg"
+   },
+   {
+    "id": 173,
+    "person": "zalando-hd-resized/train/image/12004_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08090_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08090_00.jpg"
+   },
+   {
+    "id": 174,
+    "person": "zalando-hd-resized/train/image/04199_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11839_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11839_00.jpg"
+   },
+   {
+    "id": 175,
+    "person": "zalando-hd-resized/train/image/08805_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01668_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01668_00.jpg"
+   },
+   {
+    "id": 176,
+    "person": "zalando-hd-resized/train/image/03044_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13823_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13823_00.jpg"
+   },
+   {
+    "id": 177,
+    "person": "zalando-hd-resized/train/image/03456_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00744_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00744_00.jpg"
+   },
+   {
+    "id": 178,
+    "person": "zalando-hd-resized/train/image/06655_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11763_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11763_00.jpg"
+   },
+   {
+    "id": 179,
+    "person": "zalando-hd-resized/train/image/08305_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01100_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01100_00.jpg"
+   },
+   {
+    "id": 180,
+    "person": "zalando-hd-resized/train/image/11267_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14262_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14262_00.jpg"
+   },
+   {
+    "id": 181,
+    "person": "zalando-hd-resized/train/image/05222_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03759_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03759_00.jpg"
+   },
+   {
+    "id": 182,
+    "person": "zalando-hd-resized/train/image/08392_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10564_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10564_00.jpg"
+   },
+   {
+    "id": 183,
+    "person": "zalando-hd-resized/train/image/09753_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06003_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06003_00.jpg"
+   },
+   {
+    "id": 184,
+    "person": "zalando-hd-resized/train/image/01690_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06248_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06248_00.jpg"
+   },
+   {
+    "id": 185,
+    "person": "zalando-hd-resized/train/image/05811_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00660_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00660_00.jpg"
+   },
+   {
+    "id": 186,
+    "person": "zalando-hd-resized/train/image/09202_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09491_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09491_00.jpg"
+   },
+   {
+    "id": 187,
+    "person": "zalando-hd-resized/train/image/03674_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08797_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08797_00.jpg"
+   },
+   {
+    "id": 188,
+    "person": "zalando-hd-resized/train/image/02586_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11236_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11236_00.jpg"
+   },
+   {
+    "id": 189,
+    "person": "zalando-hd-resized/train/image/04736_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13087_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13087_00.jpg"
+   },
+   {
+    "id": 190,
+    "person": "zalando-hd-resized/train/image/10085_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10992_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10992_00.jpg"
+   },
+   {
+    "id": 191,
+    "person": "zalando-hd-resized/train/image/11200_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04252_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04252_00.jpg"
+   },
+   {
+    "id": 192,
+    "person": "zalando-hd-resized/train/image/09330_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01262_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01262_00.jpg"
+   },
+   {
+    "id": 193,
+    "person": "zalando-hd-resized/train/image/02467_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09413_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09413_00.jpg"
+   },
+   {
+    "id": 194,
+    "person": "zalando-hd-resized/train/image/05913_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05890_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05890_00.jpg"
+   },
+   {
+    "id": 195,
+    "person": "zalando-hd-resized/train/image/11930_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07017_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07017_00.jpg"
+   },
+   {
+    "id": 196,
+    "person": "zalando-hd-resized/train/image/00876_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12889_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12889_00.jpg"
+   },
+   {
+    "id": 197,
+    "person": "zalando-hd-resized/train/image/03540_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14418_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14418_00.jpg"
+   },
+   {
+    "id": 198,
+    "person": "zalando-hd-resized/train/image/03264_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06384_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06384_00.jpg"
+   },
+   {
+    "id": 199,
+    "person": "zalando-hd-resized/train/image/13235_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13939_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13939_00.jpg"
+   },
+   {
+    "id": 200,
+    "person": "zalando-hd-resized/train/image/04157_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06932_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06932_00.jpg"
+   },
+   {
+    "id": 201,
+    "person": "zalando-hd-resized/train/image/05665_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09178_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09178_00.jpg"
+   },
+   {
+    "id": 202,
+    "person": "zalando-hd-resized/train/image/00838_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07810_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07810_00.jpg"
+   },
+   {
+    "id": 203,
+    "person": "zalando-hd-resized/train/image/04533_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11544_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11544_00.jpg"
+   },
+   {
+    "id": 204,
+    "person": "zalando-hd-resized/train/image/00014_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11928_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11928_00.jpg"
+   },
+   {
+    "id": 205,
+    "person": "zalando-hd-resized/train/image/13884_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01346_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01346_00.jpg"
+   },
+   {
+    "id": 206,
+    "person": "zalando-hd-resized/train/image/06146_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10232_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10232_00.jpg"
+   },
+   {
+    "id": 207,
+    "person": "zalando-hd-resized/train/image/07295_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02182_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02182_00.jpg"
+   },
+   {
+    "id": 208,
+    "person": "zalando-hd-resized/train/image/07471_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04900_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04900_00.jpg"
+   },
+   {
+    "id": 209,
+    "person": "zalando-hd-resized/train/image/12797_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04437_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04437_00.jpg"
+   },
+   {
+    "id": 210,
+    "person": "zalando-hd-resized/train/image/07071_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04002_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04002_00.jpg"
+   },
+   {
+    "id": 211,
+    "person": "zalando-hd-resized/train/image/07517_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05474_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05474_00.jpg"
+   },
+   {
+    "id": 212,
+    "person": "zalando-hd-resized/train/image/05055_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08155_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08155_00.jpg"
+   },
+   {
+    "id": 213,
+    "person": "zalando-hd-resized/train/image/06618_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05576_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05576_00.jpg"
+   },
+   {
+    "id": 214,
+    "person": "zalando-hd-resized/train/image/10601_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13548_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13548_00.jpg"
+   },
+   {
+    "id": 215,
+    "person": "zalando-hd-resized/train/image/08866_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11512_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11512_00.jpg"
+   },
+   {
+    "id": 216,
+    "person": "zalando-hd-resized/train/image/10161_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09939_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09939_00.jpg"
+   },
+   {
+    "id": 217,
+    "person": "zalando-hd-resized/train/image/05699_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06415_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06415_00.jpg"
+   },
+   {
+    "id": 218,
+    "person": "zalando-hd-resized/train/image/08352_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10009_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10009_00.jpg"
+   },
+   {
+    "id": 219,
+    "person": "zalando-hd-resized/train/image/02283_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03221_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03221_00.jpg"
+   },
+   {
+    "id": 220,
+    "person": "zalando-hd-resized/train/image/04007_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11252_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11252_00.jpg"
+   },
+   {
+    "id": 221,
+    "person": "zalando-hd-resized/train/image/03135_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13570_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13570_00.jpg"
+   },
+   {
+    "id": 222,
+    "person": "zalando-hd-resized/train/image/05717_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04977_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04977_00.jpg"
+   },
+   {
+    "id": 223,
+    "person": "zalando-hd-resized/train/image/09230_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04538_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04538_00.jpg"
+   },
+   {
+    "id": 224,
+    "person": "zalando-hd-resized/train/image/08511_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04841_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04841_00.jpg"
+   },
+   {
+    "id": 225,
+    "person": "zalando-hd-resized/train/image/03959_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08465_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08465_00.jpg"
+   },
+   {
+    "id": 226,
+    "person": "zalando-hd-resized/train/image/09806_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04396_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04396_00.jpg"
+   },
+   {
+    "id": 227,
+    "person": "zalando-hd-resized/train/image/12643_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01323_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01323_00.jpg"
+   },
+   {
+    "id": 228,
+    "person": "zalando-hd-resized/train/image/01682_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05818_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05818_00.jpg"
+   },
+   {
+    "id": 229,
+    "person": "zalando-hd-resized/train/image/01825_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08817_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08817_00.jpg"
+   },
+   {
+    "id": 230,
+    "person": "zalando-hd-resized/train/image/03263_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04823_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04823_00.jpg"
+   },
+   {
+    "id": 231,
+    "person": "zalando-hd-resized/train/image/11516_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06761_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06761_00.jpg"
+   },
+   {
+    "id": 232,
+    "person": "zalando-hd-resized/train/image/11138_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10082_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10082_00.jpg"
+   },
+   {
+    "id": 233,
+    "person": "zalando-hd-resized/train/image/04898_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08912_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08912_00.jpg"
+   },
+   {
+    "id": 234,
+    "person": "zalando-hd-resized/train/image/02428_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07275_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07275_00.jpg"
+   },
+   {
+    "id": 235,
+    "person": "zalando-hd-resized/train/image/00529_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08166_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08166_00.jpg"
+   },
+   {
+    "id": 236,
+    "person": "zalando-hd-resized/train/image/01330_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03272_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03272_00.jpg"
+   },
+   {
+    "id": 237,
+    "person": "zalando-hd-resized/train/image/01353_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05247_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05247_00.jpg"
+   },
+   {
+    "id": 238,
+    "person": "zalando-hd-resized/train/image/07904_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04006_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04006_00.jpg"
+   },
+   {
+    "id": 239,
+    "person": "zalando-hd-resized/train/image/13233_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09186_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09186_00.jpg"
+   },
+   {
+    "id": 240,
+    "person": "zalando-hd-resized/train/image/02648_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10504_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10504_00.jpg"
+   },
+   {
+    "id": 241,
+    "person": "zalando-hd-resized/train/image/03727_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03360_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03360_00.jpg"
+   },
+   {
+    "id": 242,
+    "person": "zalando-hd-resized/train/image/09132_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14625_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14625_00.jpg"
+   },
+   {
+    "id": 243,
+    "person": "zalando-hd-resized/train/image/01187_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02090_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02090_00.jpg"
+   },
+   {
+    "id": 244,
+    "person": "zalando-hd-resized/train/image/11689_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01837_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01837_00.jpg"
+   },
+   {
+    "id": 245,
+    "person": "zalando-hd-resized/train/image/08568_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06598_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06598_00.jpg"
+   },
+   {
+    "id": 246,
+    "person": "zalando-hd-resized/train/image/05719_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08345_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08345_00.jpg"
+   },
+   {
+    "id": 247,
+    "person": "zalando-hd-resized/train/image/11036_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06947_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06947_00.jpg"
+   },
+   {
+    "id": 248,
+    "person": "zalando-hd-resized/train/image/09595_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12359_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12359_00.jpg"
+   },
+   {
+    "id": 249,
+    "person": "zalando-hd-resized/train/image/13661_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02758_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02758_00.jpg"
+   },
+   {
+    "id": 250,
+    "person": "zalando-hd-resized/train/image/08130_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05480_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05480_00.jpg"
+   },
+   {
+    "id": 251,
+    "person": "zalando-hd-resized/train/image/08440_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03478_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03478_00.jpg"
+   },
+   {
+    "id": 252,
+    "person": "zalando-hd-resized/train/image/13585_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02548_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02548_00.jpg"
+   },
+   {
+    "id": 253,
+    "person": "zalando-hd-resized/train/image/02486_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05344_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05344_00.jpg"
+   },
+   {
+    "id": 254,
+    "person": "zalando-hd-resized/train/image/03942_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11499_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11499_00.jpg"
+   },
+   {
+    "id": 255,
+    "person": "zalando-hd-resized/train/image/01931_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05590_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05590_00.jpg"
+   },
+   {
+    "id": 256,
+    "person": "zalando-hd-resized/train/image/13035_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03833_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03833_00.jpg"
+   },
+   {
+    "id": 257,
+    "person": "zalando-hd-resized/train/image/12535_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09923_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09923_00.jpg"
+   },
+   {
+    "id": 258,
+    "person": "zalando-hd-resized/train/image/02351_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13644_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13644_00.jpg"
+   },
+   {
+    "id": 259,
+    "person": "zalando-hd-resized/train/image/12479_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10108_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10108_00.jpg"
+   },
+   {
+    "id": 260,
+    "person": "zalando-hd-resized/train/image/10399_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01539_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01539_00.jpg"
+   },
+   {
+    "id": 261,
+    "person": "zalando-hd-resized/train/image/14080_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05911_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05911_00.jpg"
+   },
+   {
+    "id": 262,
+    "person": "zalando-hd-resized/train/image/11380_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12099_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12099_00.jpg"
+   },
+   {
+    "id": 263,
+    "person": "zalando-hd-resized/train/image/04086_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12435_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12435_00.jpg"
+   },
+   {
+    "id": 264,
+    "person": "zalando-hd-resized/train/image/09815_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09280_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09280_00.jpg"
+   },
+   {
+    "id": 265,
+    "person": "zalando-hd-resized/train/image/12503_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10717_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10717_00.jpg"
+   },
+   {
+    "id": 266,
+    "person": "zalando-hd-resized/train/image/07263_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14213_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14213_00.jpg"
+   },
+   {
+    "id": 267,
+    "person": "zalando-hd-resized/train/image/11338_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05228_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05228_00.jpg"
+   },
+   {
+    "id": 268,
+    "person": "zalando-hd-resized/train/image/10447_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06579_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06579_00.jpg"
+   },
+   {
+    "id": 269,
+    "person": "zalando-hd-resized/train/image/01868_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05267_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05267_00.jpg"
+   },
+   {
+    "id": 270,
+    "person": "zalando-hd-resized/train/image/14294_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00343_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00343_00.jpg"
+   },
+   {
+    "id": 271,
+    "person": "zalando-hd-resized/train/image/11782_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05440_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05440_00.jpg"
+   },
+   {
+    "id": 272,
+    "person": "zalando-hd-resized/train/image/01845_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09794_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09794_00.jpg"
+   },
+   {
+    "id": 273,
+    "person": "zalando-hd-resized/train/image/07080_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01120_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01120_00.jpg"
+   },
+   {
+    "id": 274,
+    "person": "zalando-hd-resized/train/image/03175_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11023_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11023_00.jpg"
+   },
+   {
+    "id": 275,
+    "person": "zalando-hd-resized/train/image/09410_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00153_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00153_00.jpg"
+   },
+   {
+    "id": 276,
+    "person": "zalando-hd-resized/train/image/08426_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02909_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02909_00.jpg"
+   },
+   {
+    "id": 277,
+    "person": "zalando-hd-resized/train/image/02541_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09518_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09518_00.jpg"
+   },
+   {
+    "id": 278,
+    "person": "zalando-hd-resized/train/image/06294_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00322_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00322_00.jpg"
+   },
+   {
+    "id": 279,
+    "person": "zalando-hd-resized/train/image/11809_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09397_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09397_00.jpg"
+   },
+   {
+    "id": 280,
+    "person": "zalando-hd-resized/train/image/01354_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12761_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12761_00.jpg"
+   },
+   {
+    "id": 281,
+    "person": "zalando-hd-resized/train/image/00104_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13458_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13458_00.jpg"
+   },
+   {
+    "id": 282,
+    "person": "zalando-hd-resized/train/image/13130_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12387_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12387_00.jpg"
+   },
+   {
+    "id": 283,
+    "person": "zalando-hd-resized/train/image/08604_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09999_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09999_00.jpg"
+   },
+   {
+    "id": 284,
+    "person": "zalando-hd-resized/train/image/10942_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04063_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04063_00.jpg"
+   },
+   {
+    "id": 285,
+    "person": "zalando-hd-resized/train/image/02170_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13446_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13446_00.jpg"
+   },
+   {
+    "id": 286,
+    "person": "zalando-hd-resized/train/image/14169_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06487_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06487_00.jpg"
+   },
+   {
+    "id": 287,
+    "person": "zalando-hd-resized/train/image/09829_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13238_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13238_00.jpg"
+   },
+   {
+    "id": 288,
+    "person": "zalando-hd-resized/train/image/08953_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04807_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04807_00.jpg"
+   },
+   {
+    "id": 289,
+    "person": "zalando-hd-resized/train/image/03702_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09938_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09938_00.jpg"
+   },
+   {
+    "id": 290,
+    "person": "zalando-hd-resized/train/image/07373_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07286_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07286_00.jpg"
+   },
+   {
+    "id": 291,
+    "person": "zalando-hd-resized/train/image/07999_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04257_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04257_00.jpg"
+   },
+   {
+    "id": 292,
+    "person": "zalando-hd-resized/train/image/08935_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05097_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05097_00.jpg"
+   },
+   {
+    "id": 293,
+    "person": "zalando-hd-resized/train/image/09089_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13018_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13018_00.jpg"
+   },
+   {
+    "id": 294,
+    "person": "zalando-hd-resized/train/image/14135_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08639_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08639_00.jpg"
+   },
+   {
+    "id": 295,
+    "person": "zalando-hd-resized/train/image/07649_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05887_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05887_00.jpg"
+   },
+   {
+    "id": 296,
+    "person": "zalando-hd-resized/train/image/05757_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08554_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08554_00.jpg"
+   },
+   {
+    "id": 297,
+    "person": "zalando-hd-resized/train/image/02888_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07480_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07480_00.jpg"
+   },
+   {
+    "id": 298,
+    "person": "zalando-hd-resized/train/image/05312_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04231_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04231_00.jpg"
+   },
+   {
+    "id": 299,
+    "person": "zalando-hd-resized/train/image/03729_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07312_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07312_00.jpg"
+   },
+   {
+    "id": 300,
+    "person": "zalando-hd-resized/train/image/11768_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13421_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13421_00.jpg"
+   },
+   {
+    "id": 301,
+    "person": "zalando-hd-resized/train/image/08491_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05003_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05003_00.jpg"
+   },
+   {
+    "id": 302,
+    "person": "zalando-hd-resized/train/image/01244_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08375_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08375_00.jpg"
+   },
+   {
+    "id": 303,
+    "person": "zalando-hd-resized/train/image/03709_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13708_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13708_00.jpg"
+   },
+   {
+    "id": 304,
+    "person": "zalando-hd-resized/train/image/02261_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11980_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11980_00.jpg"
+   },
+   {
+    "id": 305,
+    "person": "zalando-hd-resized/train/image/05114_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13955_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13955_00.jpg"
+   },
+   {
+    "id": 306,
+    "person": "zalando-hd-resized/train/image/09049_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05404_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05404_00.jpg"
+   },
+   {
+    "id": 307,
+    "person": "zalando-hd-resized/train/image/05748_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07153_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07153_00.jpg"
+   },
+   {
+    "id": 308,
+    "person": "zalando-hd-resized/train/image/10427_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08002_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08002_00.jpg"
+   },
+   {
+    "id": 309,
+    "person": "zalando-hd-resized/train/image/14412_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05431_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05431_00.jpg"
+   },
+   {
+    "id": 310,
+    "person": "zalando-hd-resized/train/image/12923_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02225_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02225_00.jpg"
+   },
+   {
+    "id": 311,
+    "person": "zalando-hd-resized/train/image/08889_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14103_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14103_00.jpg"
+   },
+   {
+    "id": 312,
+    "person": "zalando-hd-resized/train/image/01440_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02798_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02798_00.jpg"
+   },
+   {
+    "id": 313,
+    "person": "zalando-hd-resized/train/image/04166_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01319_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01319_00.jpg"
+   },
+   {
+    "id": 314,
+    "person": "zalando-hd-resized/train/image/10817_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01638_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01638_00.jpg"
+   },
+   {
+    "id": 315,
+    "person": "zalando-hd-resized/train/image/07073_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13732_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13732_00.jpg"
+   },
+   {
+    "id": 316,
+    "person": "zalando-hd-resized/train/image/07512_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11506_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11506_00.jpg"
+   },
+   {
+    "id": 317,
+    "person": "zalando-hd-resized/train/image/06885_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02799_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02799_00.jpg"
+   },
+   {
+    "id": 318,
+    "person": "zalando-hd-resized/train/image/00543_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11507_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11507_00.jpg"
+   },
+   {
+    "id": 319,
+    "person": "zalando-hd-resized/train/image/12706_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12456_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12456_00.jpg"
+   },
+   {
+    "id": 320,
+    "person": "zalando-hd-resized/train/image/03243_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00965_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00965_00.jpg"
+   },
+   {
+    "id": 321,
+    "person": "zalando-hd-resized/train/image/10329_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01559_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01559_00.jpg"
+   },
+   {
+    "id": 322,
+    "person": "zalando-hd-resized/train/image/13041_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01951_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01951_00.jpg"
+   },
+   {
+    "id": 323,
+    "person": "zalando-hd-resized/train/image/08040_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12113_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12113_00.jpg"
+   },
+   {
+    "id": 324,
+    "person": "zalando-hd-resized/train/image/07830_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10844_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10844_00.jpg"
+   },
+   {
+    "id": 325,
+    "person": "zalando-hd-resized/train/image/09124_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10143_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10143_00.jpg"
+   },
+   {
+    "id": 326,
+    "person": "zalando-hd-resized/train/image/02683_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05902_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05902_00.jpg"
+   },
+   {
+    "id": 327,
+    "person": "zalando-hd-resized/train/image/09988_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12978_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12978_00.jpg"
+   },
+   {
+    "id": 328,
+    "person": "zalando-hd-resized/train/image/04704_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02449_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02449_00.jpg"
+   },
+   {
+    "id": 329,
+    "person": "zalando-hd-resized/train/image/04971_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04812_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04812_00.jpg"
+   },
+   {
+    "id": 330,
+    "person": "zalando-hd-resized/train/image/09599_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06313_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06313_00.jpg"
+   },
+   {
+    "id": 331,
+    "person": "zalando-hd-resized/train/image/02804_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01791_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01791_00.jpg"
+   },
+   {
+    "id": 332,
+    "person": "zalando-hd-resized/train/image/11461_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14183_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14183_00.jpg"
+   },
+   {
+    "id": 333,
+    "person": "zalando-hd-resized/train/image/07055_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03952_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03952_00.jpg"
+   },
+   {
+    "id": 334,
+    "person": "zalando-hd-resized/train/image/09762_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13309_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13309_00.jpg"
+   },
+   {
+    "id": 335,
+    "person": "zalando-hd-resized/train/image/00707_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08556_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08556_00.jpg"
+   },
+   {
+    "id": 336,
+    "person": "zalando-hd-resized/train/image/03678_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12415_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12415_00.jpg"
+   },
+   {
+    "id": 337,
+    "person": "zalando-hd-resized/train/image/08781_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07788_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07788_00.jpg"
+   },
+   {
+    "id": 338,
+    "person": "zalando-hd-resized/train/image/10765_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09917_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09917_00.jpg"
+   },
+   {
+    "id": 339,
+    "person": "zalando-hd-resized/train/image/01722_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10611_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10611_00.jpg"
+   },
+   {
+    "id": 340,
+    "person": "zalando-hd-resized/train/image/07852_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01806_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01806_00.jpg"
+   },
+   {
+    "id": 341,
+    "person": "zalando-hd-resized/train/image/05756_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02309_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02309_00.jpg"
+   },
+   {
+    "id": 342,
+    "person": "zalando-hd-resized/train/image/07514_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00012_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00012_00.jpg"
+   },
+   {
+    "id": 343,
+    "person": "zalando-hd-resized/train/image/14670_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11823_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11823_00.jpg"
+   },
+   {
+    "id": 344,
+    "person": "zalando-hd-resized/train/image/14380_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11146_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11146_00.jpg"
+   },
+   {
+    "id": 345,
+    "person": "zalando-hd-resized/train/image/11226_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05196_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05196_00.jpg"
+   },
+   {
+    "id": 346,
+    "person": "zalando-hd-resized/train/image/12017_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00382_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00382_00.jpg"
+   },
+   {
+    "id": 347,
+    "person": "zalando-hd-resized/train/image/08573_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07356_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07356_00.jpg"
+   },
+   {
+    "id": 348,
+    "person": "zalando-hd-resized/train/image/08251_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13431_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13431_00.jpg"
+   },
+   {
+    "id": 349,
+    "person": "zalando-hd-resized/train/image/06678_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12507_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12507_00.jpg"
+   },
+   {
+    "id": 350,
+    "person": "zalando-hd-resized/train/image/04643_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07818_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07818_00.jpg"
+   },
+   {
+    "id": 351,
+    "person": "zalando-hd-resized/train/image/04940_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13946_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13946_00.jpg"
+   },
+   {
+    "id": 352,
+    "person": "zalando-hd-resized/train/image/00948_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00856_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00856_00.jpg"
+   },
+   {
+    "id": 353,
+    "person": "zalando-hd-resized/train/image/02504_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13922_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13922_00.jpg"
+   },
+   {
+    "id": 354,
+    "person": "zalando-hd-resized/train/image/03463_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05716_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05716_00.jpg"
+   },
+   {
+    "id": 355,
+    "person": "zalando-hd-resized/train/image/12154_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08385_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08385_00.jpg"
+   },
+   {
+    "id": 356,
+    "person": "zalando-hd-resized/train/image/02156_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04671_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04671_00.jpg"
+   },
+   {
+    "id": 357,
+    "person": "zalando-hd-resized/train/image/11260_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10500_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10500_00.jpg"
+   },
+   {
+    "id": 358,
+    "person": "zalando-hd-resized/train/image/13087_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14499_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14499_00.jpg"
+   },
+   {
+    "id": 359,
+    "person": "zalando-hd-resized/train/image/04099_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03854_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03854_00.jpg"
+   },
+   {
+    "id": 360,
+    "person": "zalando-hd-resized/train/image/01946_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06787_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06787_00.jpg"
+   },
+   {
+    "id": 361,
+    "person": "zalando-hd-resized/train/image/11039_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01646_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01646_00.jpg"
+   },
+   {
+    "id": 362,
+    "person": "zalando-hd-resized/train/image/07637_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10718_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10718_00.jpg"
+   },
+   {
+    "id": 363,
+    "person": "zalando-hd-resized/train/image/04170_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06438_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06438_00.jpg"
+   },
+   {
+    "id": 364,
+    "person": "zalando-hd-resized/train/image/00332_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04378_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04378_00.jpg"
+   },
+   {
+    "id": 365,
+    "person": "zalando-hd-resized/train/image/01904_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00967_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00967_00.jpg"
+   },
+   {
+    "id": 366,
+    "person": "zalando-hd-resized/train/image/03692_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02249_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02249_00.jpg"
+   },
+   {
+    "id": 367,
+    "person": "zalando-hd-resized/train/image/03916_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03030_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03030_00.jpg"
+   },
+   {
+    "id": 368,
+    "person": "zalando-hd-resized/train/image/02840_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06937_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06937_00.jpg"
+   },
+   {
+    "id": 369,
+    "person": "zalando-hd-resized/train/image/04746_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01709_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01709_00.jpg"
+   },
+   {
+    "id": 370,
+    "person": "zalando-hd-resized/train/image/01081_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11682_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11682_00.jpg"
+   },
+   {
+    "id": 371,
+    "person": "zalando-hd-resized/train/image/00931_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08858_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08858_00.jpg"
+   },
+   {
+    "id": 372,
+    "person": "zalando-hd-resized/train/image/01183_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04685_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04685_00.jpg"
+   },
+   {
+    "id": 373,
+    "person": "zalando-hd-resized/train/image/12394_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06510_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06510_00.jpg"
+   },
+   {
+    "id": 374,
+    "person": "zalando-hd-resized/train/image/06418_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01724_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01724_00.jpg"
+   },
+   {
+    "id": 375,
+    "person": "zalando-hd-resized/train/image/08979_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11213_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11213_00.jpg"
+   },
+   {
+    "id": 376,
+    "person": "zalando-hd-resized/train/image/02690_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08193_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08193_00.jpg"
+   },
+   {
+    "id": 377,
+    "person": "zalando-hd-resized/train/image/07595_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13427_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13427_00.jpg"
+   },
+   {
+    "id": 378,
+    "person": "zalando-hd-resized/train/image/07582_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03295_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03295_00.jpg"
+   },
+   {
+    "id": 379,
+    "person": "zalando-hd-resized/train/image/12128_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12690_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12690_00.jpg"
+   },
+   {
+    "id": 380,
+    "person": "zalando-hd-resized/train/image/10599_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01870_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01870_00.jpg"
+   },
+   {
+    "id": 381,
+    "person": "zalando-hd-resized/train/image/12757_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07188_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07188_00.jpg"
+   },
+   {
+    "id": 382,
+    "person": "zalando-hd-resized/train/image/05780_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09374_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09374_00.jpg"
+   },
+   {
+    "id": 383,
+    "person": "zalando-hd-resized/train/image/12405_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11377_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11377_00.jpg"
+   },
+   {
+    "id": 384,
+    "person": "zalando-hd-resized/train/image/14638_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14336_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14336_00.jpg"
+   },
+   {
+    "id": 385,
+    "person": "zalando-hd-resized/train/image/10029_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11695_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11695_00.jpg"
+   },
+   {
+    "id": 386,
+    "person": "zalando-hd-resized/train/image/14265_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02700_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02700_00.jpg"
+   },
+   {
+    "id": 387,
+    "person": "zalando-hd-resized/train/image/09413_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10250_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10250_00.jpg"
+   },
+   {
+    "id": 388,
+    "person": "zalando-hd-resized/train/image/03248_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07823_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07823_00.jpg"
+   },
+   {
+    "id": 389,
+    "person": "zalando-hd-resized/train/image/08075_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02582_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02582_00.jpg"
+   },
+   {
+    "id": 390,
+    "person": "zalando-hd-resized/train/image/01110_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02602_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02602_00.jpg"
+   },
+   {
+    "id": 391,
+    "person": "zalando-hd-resized/train/image/13029_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07248_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07248_00.jpg"
+   },
+   {
+    "id": 392,
+    "person": "zalando-hd-resized/train/image/05882_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05651_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05651_00.jpg"
+   },
+   {
+    "id": 393,
+    "person": "zalando-hd-resized/train/image/10684_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05970_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05970_00.jpg"
+   },
+   {
+    "id": 394,
+    "person": "zalando-hd-resized/train/image/04222_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03609_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03609_00.jpg"
+   },
+   {
+    "id": 395,
+    "person": "zalando-hd-resized/train/image/10784_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02542_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02542_00.jpg"
+   },
+   {
+    "id": 396,
+    "person": "zalando-hd-resized/train/image/14680_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12804_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12804_00.jpg"
+   },
+   {
+    "id": 397,
+    "person": "zalando-hd-resized/train/image/06257_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09831_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09831_00.jpg"
+   },
+   {
+    "id": 398,
+    "person": "zalando-hd-resized/train/image/00399_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05804_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05804_00.jpg"
+   },
+   {
+    "id": 399,
+    "person": "zalando-hd-resized/train/image/03701_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09866_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09866_00.jpg"
+   },
+   {
+    "id": 400,
+    "person": "zalando-hd-resized/train/image/09063_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00099_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00099_00.jpg"
+   },
+   {
+    "id": 401,
+    "person": "zalando-hd-resized/train/image/13786_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11083_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11083_00.jpg"
+   },
+   {
+    "id": 402,
+    "person": "zalando-hd-resized/train/image/06979_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13953_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13953_00.jpg"
+   },
+   {
+    "id": 403,
+    "person": "zalando-hd-resized/train/image/06901_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08411_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08411_00.jpg"
+   },
+   {
+    "id": 404,
+    "person": "zalando-hd-resized/train/image/02921_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07047_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07047_00.jpg"
+   },
+   {
+    "id": 405,
+    "person": "zalando-hd-resized/train/image/09483_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14483_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14483_00.jpg"
+   },
+   {
+    "id": 406,
+    "person": "zalando-hd-resized/train/image/00702_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04159_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04159_00.jpg"
+   },
+   {
+    "id": 407,
+    "person": "zalando-hd-resized/train/image/11680_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03657_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03657_00.jpg"
+   },
+   {
+    "id": 408,
+    "person": "zalando-hd-resized/train/image/02671_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04539_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04539_00.jpg"
+   },
+   {
+    "id": 409,
+    "person": "zalando-hd-resized/train/image/08541_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12884_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12884_00.jpg"
+   },
+   {
+    "id": 410,
+    "person": "zalando-hd-resized/train/image/11490_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00091_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00091_00.jpg"
+   },
+   {
+    "id": 411,
+    "person": "zalando-hd-resized/train/image/02578_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05859_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05859_00.jpg"
+   },
+   {
+    "id": 412,
+    "person": "zalando-hd-resized/train/image/00573_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11170_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11170_00.jpg"
+   },
+   {
+    "id": 413,
+    "person": "zalando-hd-resized/train/image/14208_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12403_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12403_00.jpg"
+   },
+   {
+    "id": 414,
+    "person": "zalando-hd-resized/train/image/05766_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02528_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02528_00.jpg"
+   },
+   {
+    "id": 415,
+    "person": "zalando-hd-resized/train/image/05148_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07048_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07048_00.jpg"
+   },
+   {
+    "id": 416,
+    "person": "zalando-hd-resized/train/image/00461_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08461_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08461_00.jpg"
+   },
+   {
+    "id": 417,
+    "person": "zalando-hd-resized/train/image/02248_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09189_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09189_00.jpg"
+   },
+   {
+    "id": 418,
+    "person": "zalando-hd-resized/train/image/00204_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11413_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11413_00.jpg"
+   },
+   {
+    "id": 419,
+    "person": "zalando-hd-resized/train/image/09954_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13247_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13247_00.jpg"
+   },
+   {
+    "id": 420,
+    "person": "zalando-hd-resized/train/image/05315_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09320_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09320_00.jpg"
+   },
+   {
+    "id": 421,
+    "person": "zalando-hd-resized/train/image/00228_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02488_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02488_00.jpg"
+   },
+   {
+    "id": 422,
+    "person": "zalando-hd-resized/train/image/03918_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13763_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13763_00.jpg"
+   },
+   {
+    "id": 423,
+    "person": "zalando-hd-resized/train/image/00467_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08529_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08529_00.jpg"
+   },
+   {
+    "id": 424,
+    "person": "zalando-hd-resized/train/image/03632_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00495_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00495_00.jpg"
+   },
+   {
+    "id": 425,
+    "person": "zalando-hd-resized/train/image/04996_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11560_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11560_00.jpg"
+   },
+   {
+    "id": 426,
+    "person": "zalando-hd-resized/train/image/13803_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00146_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00146_00.jpg"
+   },
+   {
+    "id": 427,
+    "person": "zalando-hd-resized/train/image/11510_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02284_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02284_00.jpg"
+   },
+   {
+    "id": 428,
+    "person": "zalando-hd-resized/train/image/08609_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06915_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06915_00.jpg"
+   },
+   {
+    "id": 429,
+    "person": "zalando-hd-resized/train/image/13070_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08426_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08426_00.jpg"
+   },
+   {
+    "id": 430,
+    "person": "zalando-hd-resized/train/image/12963_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10757_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10757_00.jpg"
+   },
+   {
+    "id": 431,
+    "person": "zalando-hd-resized/train/image/01586_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00212_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00212_00.jpg"
+   },
+   {
+    "id": 432,
+    "person": "zalando-hd-resized/train/image/12174_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12301_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12301_00.jpg"
+   },
+   {
+    "id": 433,
+    "person": "zalando-hd-resized/train/image/09370_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04769_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04769_00.jpg"
+   },
+   {
+    "id": 434,
+    "person": "zalando-hd-resized/train/image/12115_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12288_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12288_00.jpg"
+   },
+   {
+    "id": 435,
+    "person": "zalando-hd-resized/train/image/07307_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04326_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04326_00.jpg"
+   },
+   {
+    "id": 436,
+    "person": "zalando-hd-resized/train/image/10903_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04506_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04506_00.jpg"
+   },
+   {
+    "id": 437,
+    "person": "zalando-hd-resized/train/image/05690_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03261_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03261_00.jpg"
+   },
+   {
+    "id": 438,
+    "person": "zalando-hd-resized/train/image/06410_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02903_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02903_00.jpg"
+   },
+   {
+    "id": 439,
+    "person": "zalando-hd-resized/train/image/13317_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09827_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09827_00.jpg"
+   },
+   {
+    "id": 440,
+    "person": "zalando-hd-resized/train/image/13481_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10573_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10573_00.jpg"
+   },
+   {
+    "id": 441,
+    "person": "zalando-hd-resized/train/image/09144_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14424_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14424_00.jpg"
+   },
+   {
+    "id": 442,
+    "person": "zalando-hd-resized/train/image/09805_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13094_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13094_00.jpg"
+   },
+   {
+    "id": 443,
+    "person": "zalando-hd-resized/train/image/11093_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10970_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10970_00.jpg"
+   },
+   {
+    "id": 444,
+    "person": "zalando-hd-resized/train/image/12606_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12603_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12603_00.jpg"
+   },
+   {
+    "id": 445,
+    "person": "zalando-hd-resized/train/image/00774_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03187_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03187_00.jpg"
+   },
+   {
+    "id": 446,
+    "person": "zalando-hd-resized/train/image/12720_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08776_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08776_00.jpg"
+   },
+   {
+    "id": 447,
+    "person": "zalando-hd-resized/train/image/11973_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08618_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08618_00.jpg"
+   },
+   {
+    "id": 448,
+    "person": "zalando-hd-resized/train/image/05281_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02129_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02129_00.jpg"
+   },
+   {
+    "id": 449,
+    "person": "zalando-hd-resized/train/image/04750_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08772_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08772_00.jpg"
+   },
+   {
+    "id": 450,
+    "person": "zalando-hd-resized/train/image/12295_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06204_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06204_00.jpg"
+   },
+   {
+    "id": 451,
+    "person": "zalando-hd-resized/train/image/02618_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05579_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05579_00.jpg"
+   },
+   {
+    "id": 452,
+    "person": "zalando-hd-resized/train/image/08746_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03773_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03773_00.jpg"
+   },
+   {
+    "id": 453,
+    "person": "zalando-hd-resized/train/image/04323_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13529_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13529_00.jpg"
+   },
+   {
+    "id": 454,
+    "person": "zalando-hd-resized/train/image/09174_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07830_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07830_00.jpg"
+   },
+   {
+    "id": 455,
+    "person": "zalando-hd-resized/train/image/07405_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00174_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00174_00.jpg"
+   },
+   {
+    "id": 456,
+    "person": "zalando-hd-resized/train/image/00588_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09803_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09803_00.jpg"
+   },
+   {
+    "id": 457,
+    "person": "zalando-hd-resized/train/image/13207_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00246_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00246_00.jpg"
+   },
+   {
+    "id": 458,
+    "person": "zalando-hd-resized/train/image/10446_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07698_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07698_00.jpg"
+   },
+   {
+    "id": 459,
+    "person": "zalando-hd-resized/train/image/11837_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04770_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04770_00.jpg"
+   },
+   {
+    "id": 460,
+    "person": "zalando-hd-resized/train/image/06408_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03815_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03815_00.jpg"
+   },
+   {
+    "id": 461,
+    "person": "zalando-hd-resized/train/image/05311_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01761_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01761_00.jpg"
+   },
+   {
+    "id": 462,
+    "person": "zalando-hd-resized/train/image/09488_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13797_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13797_00.jpg"
+   },
+   {
+    "id": 463,
+    "person": "zalando-hd-resized/train/image/10130_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10246_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10246_00.jpg"
+   },
+   {
+    "id": 464,
+    "person": "zalando-hd-resized/train/image/02154_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03147_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03147_00.jpg"
+   },
+   {
+    "id": 465,
+    "person": "zalando-hd-resized/train/image/11688_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08978_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08978_00.jpg"
+   },
+   {
+    "id": 466,
+    "person": "zalando-hd-resized/train/image/05447_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03325_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03325_00.jpg"
+   },
+   {
+    "id": 467,
+    "person": "zalando-hd-resized/train/image/02258_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06090_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06090_00.jpg"
+   },
+   {
+    "id": 468,
+    "person": "zalando-hd-resized/train/image/11625_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07095_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07095_00.jpg"
+   },
+   {
+    "id": 469,
+    "person": "zalando-hd-resized/train/image/00638_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04976_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04976_00.jpg"
+   },
+   {
+    "id": 470,
+    "person": "zalando-hd-resized/train/image/10722_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00719_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00719_00.jpg"
+   },
+   {
+    "id": 471,
+    "person": "zalando-hd-resized/train/image/06771_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07967_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07967_00.jpg"
+   },
+   {
+    "id": 472,
+    "person": "zalando-hd-resized/train/image/13908_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06272_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06272_00.jpg"
+   },
+   {
+    "id": 473,
+    "person": "zalando-hd-resized/train/image/11661_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10785_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10785_00.jpg"
+   },
+   {
+    "id": 474,
+    "person": "zalando-hd-resized/train/image/11648_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00238_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00238_00.jpg"
+   },
+   {
+    "id": 475,
+    "person": "zalando-hd-resized/train/image/07563_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05152_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05152_00.jpg"
+   },
+   {
+    "id": 476,
+    "person": "zalando-hd-resized/train/image/12342_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02980_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02980_00.jpg"
+   },
+   {
+    "id": 477,
+    "person": "zalando-hd-resized/train/image/03045_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07944_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07944_00.jpg"
+   },
+   {
+    "id": 478,
+    "person": "zalando-hd-resized/train/image/06858_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09635_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09635_00.jpg"
+   },
+   {
+    "id": 479,
+    "person": "zalando-hd-resized/train/image/06195_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11258_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11258_00.jpg"
+   },
+   {
+    "id": 480,
+    "person": "zalando-hd-resized/train/image/07686_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14230_00.jpg",
+    "gt": "zalando-hd-resized/train/image/14230_00.jpg"
+   },
+   {
+    "id": 481,
+    "person": "zalando-hd-resized/train/image/03763_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08267_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08267_00.jpg"
+   },
+   {
+    "id": 482,
+    "person": "zalando-hd-resized/train/image/00569_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01185_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01185_00.jpg"
+   },
+   {
+    "id": 483,
+    "person": "zalando-hd-resized/train/image/13347_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01348_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01348_00.jpg"
+   },
+   {
+    "id": 484,
+    "person": "zalando-hd-resized/train/image/13362_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12221_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12221_00.jpg"
+   },
+   {
+    "id": 485,
+    "person": "zalando-hd-resized/train/image/03638_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01883_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01883_00.jpg"
+   },
+   {
+    "id": 486,
+    "person": "zalando-hd-resized/train/image/05376_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08171_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08171_00.jpg"
+   },
+   {
+    "id": 487,
+    "person": "zalando-hd-resized/train/image/09455_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06694_00.jpg",
+    "gt": "zalando-hd-resized/train/image/06694_00.jpg"
+   },
+   {
+    "id": 488,
+    "person": "zalando-hd-resized/train/image/09421_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05294_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05294_00.jpg"
+   },
+   {
+    "id": 489,
+    "person": "zalando-hd-resized/train/image/14007_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12444_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12444_00.jpg"
+   },
+   {
+    "id": 490,
+    "person": "zalando-hd-resized/train/image/00398_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02637_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02637_00.jpg"
+   },
+   {
+    "id": 491,
+    "person": "zalando-hd-resized/train/image/00973_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04899_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04899_00.jpg"
+   },
+   {
+    "id": 492,
+    "person": "zalando-hd-resized/train/image/09068_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00621_00.jpg",
+    "gt": "zalando-hd-resized/train/image/00621_00.jpg"
+   },
+   {
+    "id": 493,
+    "person": "zalando-hd-resized/train/image/14142_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02983_00.jpg",
+    "gt": "zalando-hd-resized/train/image/02983_00.jpg"
+   },
+   {
+    "id": 494,
+    "person": "zalando-hd-resized/train/image/13656_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04347_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04347_00.jpg"
+   },
+   {
+    "id": 495,
+    "person": "zalando-hd-resized/train/image/14095_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01177_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01177_00.jpg"
+   },
+   {
+    "id": 496,
+    "person": "zalando-hd-resized/train/image/09827_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10325_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10325_00.jpg"
+   },
+   {
+    "id": 497,
+    "person": "zalando-hd-resized/train/image/04727_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08587_00.jpg",
+    "gt": "zalando-hd-resized/train/image/08587_00.jpg"
+   },
+   {
+    "id": 498,
+    "person": "zalando-hd-resized/train/image/05351_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07834_00.jpg",
+    "gt": "zalando-hd-resized/train/image/07834_00.jpg"
+   },
+   {
+    "id": 499,
+    "person": "zalando-hd-resized/train/image/01628_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03113_00.jpg",
+    "gt": "zalando-hd-resized/train/image/03113_00.jpg"
+   },
+   {
+    "id": 500,
+    "person": "zalando-hd-resized/train/image/08475_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11410_00.jpg",
+    "gt": "zalando-hd-resized/train/image/11410_00.jpg"
+   },
+   {
+    "id": 501,
+    "person": "zalando-hd-resized/train/image/01555_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04911_00.jpg",
+    "gt": "zalando-hd-resized/train/image/04911_00.jpg"
+   },
+   {
+    "id": 502,
+    "person": "zalando-hd-resized/train/image/04352_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05425_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05425_00.jpg"
+   },
+   {
+    "id": 503,
+    "person": "zalando-hd-resized/train/image/00182_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05214_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05214_00.jpg"
+   },
+   {
+    "id": 504,
+    "person": "zalando-hd-resized/train/image/00511_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05870_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05870_00.jpg"
+   },
+   {
+    "id": 505,
+    "person": "zalando-hd-resized/train/image/01897_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01443_00.jpg",
+    "gt": "zalando-hd-resized/train/image/01443_00.jpg"
+   },
+   {
+    "id": 506,
+    "person": "zalando-hd-resized/train/image/06104_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05243_00.jpg",
+    "gt": "zalando-hd-resized/train/image/05243_00.jpg"
+   },
+   {
+    "id": 507,
+    "person": "zalando-hd-resized/train/image/04124_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12352_00.jpg",
+    "gt": "zalando-hd-resized/train/image/12352_00.jpg"
+   },
+   {
+    "id": 508,
+    "person": "zalando-hd-resized/train/image/13781_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10261_00.jpg",
+    "gt": "zalando-hd-resized/train/image/10261_00.jpg"
+   },
+   {
+    "id": 509,
+    "person": "zalando-hd-resized/train/image/05608_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09034_00.jpg",
+    "gt": "zalando-hd-resized/train/image/09034_00.jpg"
+   },
+   {
+    "id": 510,
+    "person": "zalando-hd-resized/train/image/06788_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13918_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13918_00.jpg"
+   },
+   {
+    "id": 511,
+    "person": "zalando-hd-resized/train/image/02900_00.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13229_00.jpg",
+    "gt": "zalando-hd-resized/train/image/13229_00.jpg"
+   }
+  ]
+ },
+ "wild": {
+  "n_persons": 100,
+  "n_garments_per_person": 5,
+  "note": "Street TryOn validation persons x VITON-HD garments; first 200 pairs = 40 persons.",
+  "pairs": [
+   {
+    "id": 0,
+    "person": "street_tryon/validation/image/018893.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10046_00.jpg"
+   },
+   {
+    "id": 1,
+    "person": "street_tryon/validation/image/018893.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10102_00.jpg"
+   },
+   {
+    "id": 2,
+    "person": "street_tryon/validation/image/018893.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06156_00.jpg"
+   },
+   {
+    "id": 3,
+    "person": "street_tryon/validation/image/018893.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 4,
+    "person": "street_tryon/validation/image/018893.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04530_00.jpg"
+   },
+   {
+    "id": 5,
+    "person": "street_tryon/validation/image/025911.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 6,
+    "person": "street_tryon/validation/image/025911.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10046_00.jpg"
+   },
+   {
+    "id": 7,
+    "person": "street_tryon/validation/image/025911.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 8,
+    "person": "street_tryon/validation/image/025911.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08031_00.jpg"
+   },
+   {
+    "id": 9,
+    "person": "street_tryon/validation/image/025911.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11145_00.jpg"
+   },
+   {
+    "id": 10,
+    "person": "street_tryon/validation/image/028608.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12081_00.jpg"
+   },
+   {
+    "id": 11,
+    "person": "street_tryon/validation/image/028608.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 12,
+    "person": "street_tryon/validation/image/028608.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01299_00.jpg"
+   },
+   {
+    "id": 13,
+    "person": "street_tryon/validation/image/028608.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03787_00.jpg"
+   },
+   {
+    "id": 14,
+    "person": "street_tryon/validation/image/028608.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12884_00.jpg"
+   },
+   {
+    "id": 15,
+    "person": "street_tryon/validation/image/014131.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08680_00.jpg"
+   },
+   {
+    "id": 16,
+    "person": "street_tryon/validation/image/014131.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05623_00.jpg"
+   },
+   {
+    "id": 17,
+    "person": "street_tryon/validation/image/014131.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08056_00.jpg"
+   },
+   {
+    "id": 18,
+    "person": "street_tryon/validation/image/014131.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00561_00.jpg"
+   },
+   {
+    "id": 19,
+    "person": "street_tryon/validation/image/014131.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08043_00.jpg"
+   },
+   {
+    "id": 20,
+    "person": "street_tryon/validation/image/024312.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05362_00.jpg"
+   },
+   {
+    "id": 21,
+    "person": "street_tryon/validation/image/024312.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00561_00.jpg"
+   },
+   {
+    "id": 22,
+    "person": "street_tryon/validation/image/024312.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04284_00.jpg"
+   },
+   {
+    "id": 23,
+    "person": "street_tryon/validation/image/024312.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 24,
+    "person": "street_tryon/validation/image/024312.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01299_00.jpg"
+   },
+   {
+    "id": 25,
+    "person": "street_tryon/validation/image/023748.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08658_00.jpg"
+   },
+   {
+    "id": 26,
+    "person": "street_tryon/validation/image/023748.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07258_00.jpg"
+   },
+   {
+    "id": 27,
+    "person": "street_tryon/validation/image/023748.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01299_00.jpg"
+   },
+   {
+    "id": 28,
+    "person": "street_tryon/validation/image/023748.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11666_00.jpg"
+   },
+   {
+    "id": 29,
+    "person": "street_tryon/validation/image/023748.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07849_00.jpg"
+   },
+   {
+    "id": 30,
+    "person": "street_tryon/validation/image/016438.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08658_00.jpg"
+   },
+   {
+    "id": 31,
+    "person": "street_tryon/validation/image/016438.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11907_00.jpg"
+   },
+   {
+    "id": 32,
+    "person": "street_tryon/validation/image/016438.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 33,
+    "person": "street_tryon/validation/image/016438.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01749_00.jpg"
+   },
+   {
+    "id": 34,
+    "person": "street_tryon/validation/image/016438.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00408_00.jpg"
+   },
+   {
+    "id": 35,
+    "person": "street_tryon/validation/image/023323.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00558_00.jpg"
+   },
+   {
+    "id": 36,
+    "person": "street_tryon/validation/image/023323.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06156_00.jpg"
+   },
+   {
+    "id": 37,
+    "person": "street_tryon/validation/image/023323.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 38,
+    "person": "street_tryon/validation/image/023323.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 39,
+    "person": "street_tryon/validation/image/023323.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11145_00.jpg"
+   },
+   {
+    "id": 40,
+    "person": "street_tryon/validation/image/032030.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05362_00.jpg"
+   },
+   {
+    "id": 41,
+    "person": "street_tryon/validation/image/032030.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09008_00.jpg"
+   },
+   {
+    "id": 42,
+    "person": "street_tryon/validation/image/032030.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09865_00.jpg"
+   },
+   {
+    "id": 43,
+    "person": "street_tryon/validation/image/032030.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12229_00.jpg"
+   },
+   {
+    "id": 44,
+    "person": "street_tryon/validation/image/032030.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03787_00.jpg"
+   },
+   {
+    "id": 45,
+    "person": "street_tryon/validation/image/023639.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02845_00.jpg"
+   },
+   {
+    "id": 46,
+    "person": "street_tryon/validation/image/023639.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00408_00.jpg"
+   },
+   {
+    "id": 47,
+    "person": "street_tryon/validation/image/023639.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05362_00.jpg"
+   },
+   {
+    "id": 48,
+    "person": "street_tryon/validation/image/023639.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09865_00.jpg"
+   },
+   {
+    "id": 49,
+    "person": "street_tryon/validation/image/023639.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04549_00.jpg"
+   },
+   {
+    "id": 50,
+    "person": "street_tryon/validation/image/027422.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14354_00.jpg"
+   },
+   {
+    "id": 51,
+    "person": "street_tryon/validation/image/027422.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08137_00.jpg"
+   },
+   {
+    "id": 52,
+    "person": "street_tryon/validation/image/027422.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01299_00.jpg"
+   },
+   {
+    "id": 53,
+    "person": "street_tryon/validation/image/027422.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04549_00.jpg"
+   },
+   {
+    "id": 54,
+    "person": "street_tryon/validation/image/027422.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00558_00.jpg"
+   },
+   {
+    "id": 55,
+    "person": "street_tryon/validation/image/024197.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13292_00.jpg"
+   },
+   {
+    "id": 56,
+    "person": "street_tryon/validation/image/024197.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10046_00.jpg"
+   },
+   {
+    "id": 57,
+    "person": "street_tryon/validation/image/024197.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00598_00.jpg"
+   },
+   {
+    "id": 58,
+    "person": "street_tryon/validation/image/024197.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02845_00.jpg"
+   },
+   {
+    "id": 59,
+    "person": "street_tryon/validation/image/024197.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07258_00.jpg"
+   },
+   {
+    "id": 60,
+    "person": "street_tryon/validation/image/027112.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08043_00.jpg"
+   },
+   {
+    "id": 61,
+    "person": "street_tryon/validation/image/027112.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08137_00.jpg"
+   },
+   {
+    "id": 62,
+    "person": "street_tryon/validation/image/027112.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 63,
+    "person": "street_tryon/validation/image/027112.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13698_00.jpg"
+   },
+   {
+    "id": 64,
+    "person": "street_tryon/validation/image/027112.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08658_00.jpg"
+   },
+   {
+    "id": 65,
+    "person": "street_tryon/validation/image/023080.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14354_00.jpg"
+   },
+   {
+    "id": 66,
+    "person": "street_tryon/validation/image/023080.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 67,
+    "person": "street_tryon/validation/image/023080.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05362_00.jpg"
+   },
+   {
+    "id": 68,
+    "person": "street_tryon/validation/image/023080.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04549_00.jpg"
+   },
+   {
+    "id": 69,
+    "person": "street_tryon/validation/image/023080.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13292_00.jpg"
+   },
+   {
+    "id": 70,
+    "person": "street_tryon/validation/image/016486.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12229_00.jpg"
+   },
+   {
+    "id": 71,
+    "person": "street_tryon/validation/image/016486.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00408_00.jpg"
+   },
+   {
+    "id": 72,
+    "person": "street_tryon/validation/image/016486.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00558_00.jpg"
+   },
+   {
+    "id": 73,
+    "person": "street_tryon/validation/image/016486.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04284_00.jpg"
+   },
+   {
+    "id": 74,
+    "person": "street_tryon/validation/image/016486.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05623_00.jpg"
+   },
+   {
+    "id": 75,
+    "person": "street_tryon/validation/image/018671.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12884_00.jpg"
+   },
+   {
+    "id": 76,
+    "person": "street_tryon/validation/image/018671.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06929_00.jpg"
+   },
+   {
+    "id": 77,
+    "person": "street_tryon/validation/image/018671.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01749_00.jpg"
+   },
+   {
+    "id": 78,
+    "person": "street_tryon/validation/image/018671.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09008_00.jpg"
+   },
+   {
+    "id": 79,
+    "person": "street_tryon/validation/image/018671.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08043_00.jpg"
+   },
+   {
+    "id": 80,
+    "person": "street_tryon/validation/image/028019.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09665_00.jpg"
+   },
+   {
+    "id": 81,
+    "person": "street_tryon/validation/image/028019.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00561_00.jpg"
+   },
+   {
+    "id": 82,
+    "person": "street_tryon/validation/image/028019.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04530_00.jpg"
+   },
+   {
+    "id": 83,
+    "person": "street_tryon/validation/image/028019.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08595_00.jpg"
+   },
+   {
+    "id": 84,
+    "person": "street_tryon/validation/image/028019.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08031_00.jpg"
+   },
+   {
+    "id": 85,
+    "person": "street_tryon/validation/image/026402.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 86,
+    "person": "street_tryon/validation/image/026402.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14354_00.jpg"
+   },
+   {
+    "id": 87,
+    "person": "street_tryon/validation/image/026402.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06929_00.jpg"
+   },
+   {
+    "id": 88,
+    "person": "street_tryon/validation/image/026402.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09008_00.jpg"
+   },
+   {
+    "id": 89,
+    "person": "street_tryon/validation/image/026402.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13698_00.jpg"
+   },
+   {
+    "id": 90,
+    "person": "street_tryon/validation/image/017884.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 91,
+    "person": "street_tryon/validation/image/017884.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02845_00.jpg"
+   },
+   {
+    "id": 92,
+    "person": "street_tryon/validation/image/017884.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07849_00.jpg"
+   },
+   {
+    "id": 93,
+    "person": "street_tryon/validation/image/017884.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06929_00.jpg"
+   },
+   {
+    "id": 94,
+    "person": "street_tryon/validation/image/017884.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00130_00.jpg"
+   },
+   {
+    "id": 95,
+    "person": "street_tryon/validation/image/023325.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09551_00.jpg"
+   },
+   {
+    "id": 96,
+    "person": "street_tryon/validation/image/023325.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02684_00.jpg"
+   },
+   {
+    "id": 97,
+    "person": "street_tryon/validation/image/023325.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00561_00.jpg"
+   },
+   {
+    "id": 98,
+    "person": "street_tryon/validation/image/023325.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 99,
+    "person": "street_tryon/validation/image/023325.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11666_00.jpg"
+   },
+   {
+    "id": 100,
+    "person": "street_tryon/validation/image/027289.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12884_00.jpg"
+   },
+   {
+    "id": 101,
+    "person": "street_tryon/validation/image/027289.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05362_00.jpg"
+   },
+   {
+    "id": 102,
+    "person": "street_tryon/validation/image/027289.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 103,
+    "person": "street_tryon/validation/image/027289.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 104,
+    "person": "street_tryon/validation/image/027289.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06929_00.jpg"
+   },
+   {
+    "id": 105,
+    "person": "street_tryon/validation/image/010853.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09551_00.jpg"
+   },
+   {
+    "id": 106,
+    "person": "street_tryon/validation/image/010853.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08137_00.jpg"
+   },
+   {
+    "id": 107,
+    "person": "street_tryon/validation/image/010853.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 108,
+    "person": "street_tryon/validation/image/010853.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10102_00.jpg"
+   },
+   {
+    "id": 109,
+    "person": "street_tryon/validation/image/010853.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08658_00.jpg"
+   },
+   {
+    "id": 110,
+    "person": "street_tryon/validation/image/023429.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12081_00.jpg"
+   },
+   {
+    "id": 111,
+    "person": "street_tryon/validation/image/023429.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 112,
+    "person": "street_tryon/validation/image/023429.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13818_00.jpg"
+   },
+   {
+    "id": 113,
+    "person": "street_tryon/validation/image/023429.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08658_00.jpg"
+   },
+   {
+    "id": 114,
+    "person": "street_tryon/validation/image/023429.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 115,
+    "person": "street_tryon/validation/image/022811.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 116,
+    "person": "street_tryon/validation/image/022811.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00558_00.jpg"
+   },
+   {
+    "id": 117,
+    "person": "street_tryon/validation/image/022811.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11666_00.jpg"
+   },
+   {
+    "id": 118,
+    "person": "street_tryon/validation/image/022811.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01749_00.jpg"
+   },
+   {
+    "id": 119,
+    "person": "street_tryon/validation/image/022811.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10046_00.jpg"
+   },
+   {
+    "id": 120,
+    "person": "street_tryon/validation/image/019469.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04530_00.jpg"
+   },
+   {
+    "id": 121,
+    "person": "street_tryon/validation/image/019469.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01299_00.jpg"
+   },
+   {
+    "id": 122,
+    "person": "street_tryon/validation/image/019469.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 123,
+    "person": "street_tryon/validation/image/019469.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10102_00.jpg"
+   },
+   {
+    "id": 124,
+    "person": "street_tryon/validation/image/019469.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00130_00.jpg"
+   },
+   {
+    "id": 125,
+    "person": "street_tryon/validation/image/028448.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 126,
+    "person": "street_tryon/validation/image/028448.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06156_00.jpg"
+   },
+   {
+    "id": 127,
+    "person": "street_tryon/validation/image/028448.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05623_00.jpg"
+   },
+   {
+    "id": 128,
+    "person": "street_tryon/validation/image/028448.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11145_00.jpg"
+   },
+   {
+    "id": 129,
+    "person": "street_tryon/validation/image/028448.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04530_00.jpg"
+   },
+   {
+    "id": 130,
+    "person": "street_tryon/validation/image/023956.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 131,
+    "person": "street_tryon/validation/image/023956.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12229_00.jpg"
+   },
+   {
+    "id": 132,
+    "person": "street_tryon/validation/image/023956.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 133,
+    "person": "street_tryon/validation/image/023956.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11065_00.jpg"
+   },
+   {
+    "id": 134,
+    "person": "street_tryon/validation/image/023956.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08595_00.jpg"
+   },
+   {
+    "id": 135,
+    "person": "street_tryon/validation/image/029906.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02684_00.jpg"
+   },
+   {
+    "id": 136,
+    "person": "street_tryon/validation/image/029906.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07258_00.jpg"
+   },
+   {
+    "id": 137,
+    "person": "street_tryon/validation/image/029906.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12081_00.jpg"
+   },
+   {
+    "id": 138,
+    "person": "street_tryon/validation/image/029906.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08658_00.jpg"
+   },
+   {
+    "id": 139,
+    "person": "street_tryon/validation/image/029906.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09551_00.jpg"
+   },
+   {
+    "id": 140,
+    "person": "street_tryon/validation/image/029009.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08031_00.jpg"
+   },
+   {
+    "id": 141,
+    "person": "street_tryon/validation/image/029009.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 142,
+    "person": "street_tryon/validation/image/029009.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11065_00.jpg"
+   },
+   {
+    "id": 143,
+    "person": "street_tryon/validation/image/029009.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 144,
+    "person": "street_tryon/validation/image/029009.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08658_00.jpg"
+   },
+   {
+    "id": 145,
+    "person": "street_tryon/validation/image/029014.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 146,
+    "person": "street_tryon/validation/image/029014.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 147,
+    "person": "street_tryon/validation/image/029014.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00561_00.jpg"
+   },
+   {
+    "id": 148,
+    "person": "street_tryon/validation/image/029014.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02845_00.jpg"
+   },
+   {
+    "id": 149,
+    "person": "street_tryon/validation/image/029014.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 150,
+    "person": "street_tryon/validation/image/019617.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13818_00.jpg"
+   },
+   {
+    "id": 151,
+    "person": "street_tryon/validation/image/019617.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01299_00.jpg"
+   },
+   {
+    "id": 152,
+    "person": "street_tryon/validation/image/019617.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12081_00.jpg"
+   },
+   {
+    "id": 153,
+    "person": "street_tryon/validation/image/019617.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12455_00.jpg"
+   },
+   {
+    "id": 154,
+    "person": "street_tryon/validation/image/019617.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08056_00.jpg"
+   },
+   {
+    "id": 155,
+    "person": "street_tryon/validation/image/030294.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00598_00.jpg"
+   },
+   {
+    "id": 156,
+    "person": "street_tryon/validation/image/030294.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 157,
+    "person": "street_tryon/validation/image/030294.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08658_00.jpg"
+   },
+   {
+    "id": 158,
+    "person": "street_tryon/validation/image/030294.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04549_00.jpg"
+   },
+   {
+    "id": 159,
+    "person": "street_tryon/validation/image/030294.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01749_00.jpg"
+   },
+   {
+    "id": 160,
+    "person": "street_tryon/validation/image/017779.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08137_00.jpg"
+   },
+   {
+    "id": 161,
+    "person": "street_tryon/validation/image/017779.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09008_00.jpg"
+   },
+   {
+    "id": 162,
+    "person": "street_tryon/validation/image/017779.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 163,
+    "person": "street_tryon/validation/image/017779.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11065_00.jpg"
+   },
+   {
+    "id": 164,
+    "person": "street_tryon/validation/image/017779.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02684_00.jpg"
+   },
+   {
+    "id": 165,
+    "person": "street_tryon/validation/image/014709.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05623_00.jpg"
+   },
+   {
+    "id": 166,
+    "person": "street_tryon/validation/image/014709.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06929_00.jpg"
+   },
+   {
+    "id": 167,
+    "person": "street_tryon/validation/image/014709.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03787_00.jpg"
+   },
+   {
+    "id": 168,
+    "person": "street_tryon/validation/image/014709.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11065_00.jpg"
+   },
+   {
+    "id": 169,
+    "person": "street_tryon/validation/image/014709.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04530_00.jpg"
+   },
+   {
+    "id": 170,
+    "person": "street_tryon/validation/image/022641.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05623_00.jpg"
+   },
+   {
+    "id": 171,
+    "person": "street_tryon/validation/image/022641.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 172,
+    "person": "street_tryon/validation/image/022641.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 173,
+    "person": "street_tryon/validation/image/022641.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 174,
+    "person": "street_tryon/validation/image/022641.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04549_00.jpg"
+   },
+   {
+    "id": 175,
+    "person": "street_tryon/validation/image/024572.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11145_00.jpg"
+   },
+   {
+    "id": 176,
+    "person": "street_tryon/validation/image/024572.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08056_00.jpg"
+   },
+   {
+    "id": 177,
+    "person": "street_tryon/validation/image/024572.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00408_00.jpg"
+   },
+   {
+    "id": 178,
+    "person": "street_tryon/validation/image/024572.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09551_00.jpg"
+   },
+   {
+    "id": 179,
+    "person": "street_tryon/validation/image/024572.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07258_00.jpg"
+   },
+   {
+    "id": 180,
+    "person": "street_tryon/validation/image/015060.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10102_00.jpg"
+   },
+   {
+    "id": 181,
+    "person": "street_tryon/validation/image/015060.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00408_00.jpg"
+   },
+   {
+    "id": 182,
+    "person": "street_tryon/validation/image/015060.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03787_00.jpg"
+   },
+   {
+    "id": 183,
+    "person": "street_tryon/validation/image/015060.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12884_00.jpg"
+   },
+   {
+    "id": 184,
+    "person": "street_tryon/validation/image/015060.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 185,
+    "person": "street_tryon/validation/image/020771.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 186,
+    "person": "street_tryon/validation/image/020771.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00130_00.jpg"
+   },
+   {
+    "id": 187,
+    "person": "street_tryon/validation/image/020771.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07258_00.jpg"
+   },
+   {
+    "id": 188,
+    "person": "street_tryon/validation/image/020771.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06156_00.jpg"
+   },
+   {
+    "id": 189,
+    "person": "street_tryon/validation/image/020771.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03787_00.jpg"
+   },
+   {
+    "id": 190,
+    "person": "street_tryon/validation/image/023697.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 191,
+    "person": "street_tryon/validation/image/023697.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 192,
+    "person": "street_tryon/validation/image/023697.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09551_00.jpg"
+   },
+   {
+    "id": 193,
+    "person": "street_tryon/validation/image/023697.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08137_00.jpg"
+   },
+   {
+    "id": 194,
+    "person": "street_tryon/validation/image/023697.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 195,
+    "person": "street_tryon/validation/image/020152.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02684_00.jpg"
+   },
+   {
+    "id": 196,
+    "person": "street_tryon/validation/image/020152.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12229_00.jpg"
+   },
+   {
+    "id": 197,
+    "person": "street_tryon/validation/image/020152.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12455_00.jpg"
+   },
+   {
+    "id": 198,
+    "person": "street_tryon/validation/image/020152.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14354_00.jpg"
+   },
+   {
+    "id": 199,
+    "person": "street_tryon/validation/image/020152.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07258_00.jpg"
+   },
+   {
+    "id": 200,
+    "person": "street_tryon/validation/image/019040.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12455_00.jpg"
+   },
+   {
+    "id": 201,
+    "person": "street_tryon/validation/image/019040.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08056_00.jpg"
+   },
+   {
+    "id": 202,
+    "person": "street_tryon/validation/image/019040.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09008_00.jpg"
+   },
+   {
+    "id": 203,
+    "person": "street_tryon/validation/image/019040.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00130_00.jpg"
+   },
+   {
+    "id": 204,
+    "person": "street_tryon/validation/image/019040.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04549_00.jpg"
+   },
+   {
+    "id": 205,
+    "person": "street_tryon/validation/image/017097.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08595_00.jpg"
+   },
+   {
+    "id": 206,
+    "person": "street_tryon/validation/image/017097.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02845_00.jpg"
+   },
+   {
+    "id": 207,
+    "person": "street_tryon/validation/image/017097.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12884_00.jpg"
+   },
+   {
+    "id": 208,
+    "person": "street_tryon/validation/image/017097.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11907_00.jpg"
+   },
+   {
+    "id": 209,
+    "person": "street_tryon/validation/image/017097.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 210,
+    "person": "street_tryon/validation/image/012103.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04284_00.jpg"
+   },
+   {
+    "id": 211,
+    "person": "street_tryon/validation/image/012103.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08680_00.jpg"
+   },
+   {
+    "id": 212,
+    "person": "street_tryon/validation/image/012103.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11065_00.jpg"
+   },
+   {
+    "id": 213,
+    "person": "street_tryon/validation/image/012103.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12455_00.jpg"
+   },
+   {
+    "id": 214,
+    "person": "street_tryon/validation/image/012103.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 215,
+    "person": "street_tryon/validation/image/013056.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11907_00.jpg"
+   },
+   {
+    "id": 216,
+    "person": "street_tryon/validation/image/013056.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13698_00.jpg"
+   },
+   {
+    "id": 217,
+    "person": "street_tryon/validation/image/013056.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 218,
+    "person": "street_tryon/validation/image/013056.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 219,
+    "person": "street_tryon/validation/image/013056.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14354_00.jpg"
+   },
+   {
+    "id": 220,
+    "person": "street_tryon/validation/image/021042.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08595_00.jpg"
+   },
+   {
+    "id": 221,
+    "person": "street_tryon/validation/image/021042.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00558_00.jpg"
+   },
+   {
+    "id": 222,
+    "person": "street_tryon/validation/image/021042.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12455_00.jpg"
+   },
+   {
+    "id": 223,
+    "person": "street_tryon/validation/image/021042.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 224,
+    "person": "street_tryon/validation/image/021042.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13818_00.jpg"
+   },
+   {
+    "id": 225,
+    "person": "street_tryon/validation/image/030306.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04530_00.jpg"
+   },
+   {
+    "id": 226,
+    "person": "street_tryon/validation/image/030306.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00130_00.jpg"
+   },
+   {
+    "id": 227,
+    "person": "street_tryon/validation/image/030306.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08680_00.jpg"
+   },
+   {
+    "id": 228,
+    "person": "street_tryon/validation/image/030306.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11145_00.jpg"
+   },
+   {
+    "id": 229,
+    "person": "street_tryon/validation/image/030306.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 230,
+    "person": "street_tryon/validation/image/014171.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00408_00.jpg"
+   },
+   {
+    "id": 231,
+    "person": "street_tryon/validation/image/014171.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08043_00.jpg"
+   },
+   {
+    "id": 232,
+    "person": "street_tryon/validation/image/014171.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00598_00.jpg"
+   },
+   {
+    "id": 233,
+    "person": "street_tryon/validation/image/014171.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 234,
+    "person": "street_tryon/validation/image/014171.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00558_00.jpg"
+   },
+   {
+    "id": 235,
+    "person": "street_tryon/validation/image/029465.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13698_00.jpg"
+   },
+   {
+    "id": 236,
+    "person": "street_tryon/validation/image/029465.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13292_00.jpg"
+   },
+   {
+    "id": 237,
+    "person": "street_tryon/validation/image/029465.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08680_00.jpg"
+   },
+   {
+    "id": 238,
+    "person": "street_tryon/validation/image/029465.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07849_00.jpg"
+   },
+   {
+    "id": 239,
+    "person": "street_tryon/validation/image/029465.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00558_00.jpg"
+   },
+   {
+    "id": 240,
+    "person": "street_tryon/validation/image/027723.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04549_00.jpg"
+   },
+   {
+    "id": 241,
+    "person": "street_tryon/validation/image/027723.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12081_00.jpg"
+   },
+   {
+    "id": 242,
+    "person": "street_tryon/validation/image/027723.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08658_00.jpg"
+   },
+   {
+    "id": 243,
+    "person": "street_tryon/validation/image/027723.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00408_00.jpg"
+   },
+   {
+    "id": 244,
+    "person": "street_tryon/validation/image/027723.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11065_00.jpg"
+   },
+   {
+    "id": 245,
+    "person": "street_tryon/validation/image/018756.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 246,
+    "person": "street_tryon/validation/image/018756.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08031_00.jpg"
+   },
+   {
+    "id": 247,
+    "person": "street_tryon/validation/image/018756.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12229_00.jpg"
+   },
+   {
+    "id": 248,
+    "person": "street_tryon/validation/image/018756.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11666_00.jpg"
+   },
+   {
+    "id": 249,
+    "person": "street_tryon/validation/image/018756.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08056_00.jpg"
+   },
+   {
+    "id": 250,
+    "person": "street_tryon/validation/image/026613.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05362_00.jpg"
+   },
+   {
+    "id": 251,
+    "person": "street_tryon/validation/image/026613.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02684_00.jpg"
+   },
+   {
+    "id": 252,
+    "person": "street_tryon/validation/image/026613.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10046_00.jpg"
+   },
+   {
+    "id": 253,
+    "person": "street_tryon/validation/image/026613.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13818_00.jpg"
+   },
+   {
+    "id": 254,
+    "person": "street_tryon/validation/image/026613.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04549_00.jpg"
+   },
+   {
+    "id": 255,
+    "person": "street_tryon/validation/image/031467.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08137_00.jpg"
+   },
+   {
+    "id": 256,
+    "person": "street_tryon/validation/image/031467.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06929_00.jpg"
+   },
+   {
+    "id": 257,
+    "person": "street_tryon/validation/image/031467.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04549_00.jpg"
+   },
+   {
+    "id": 258,
+    "person": "street_tryon/validation/image/031467.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00558_00.jpg"
+   },
+   {
+    "id": 259,
+    "person": "street_tryon/validation/image/031467.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11666_00.jpg"
+   },
+   {
+    "id": 260,
+    "person": "street_tryon/validation/image/027077.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08680_00.jpg"
+   },
+   {
+    "id": 261,
+    "person": "street_tryon/validation/image/027077.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11666_00.jpg"
+   },
+   {
+    "id": 262,
+    "person": "street_tryon/validation/image/027077.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03787_00.jpg"
+   },
+   {
+    "id": 263,
+    "person": "street_tryon/validation/image/027077.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14354_00.jpg"
+   },
+   {
+    "id": 264,
+    "person": "street_tryon/validation/image/027077.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 265,
+    "person": "street_tryon/validation/image/021023.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06156_00.jpg"
+   },
+   {
+    "id": 266,
+    "person": "street_tryon/validation/image/021023.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13698_00.jpg"
+   },
+   {
+    "id": 267,
+    "person": "street_tryon/validation/image/021023.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11145_00.jpg"
+   },
+   {
+    "id": 268,
+    "person": "street_tryon/validation/image/021023.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01749_00.jpg"
+   },
+   {
+    "id": 269,
+    "person": "street_tryon/validation/image/021023.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12081_00.jpg"
+   },
+   {
+    "id": 270,
+    "person": "street_tryon/validation/image/017098.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09865_00.jpg"
+   },
+   {
+    "id": 271,
+    "person": "street_tryon/validation/image/017098.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08658_00.jpg"
+   },
+   {
+    "id": 272,
+    "person": "street_tryon/validation/image/017098.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00130_00.jpg"
+   },
+   {
+    "id": 273,
+    "person": "street_tryon/validation/image/017098.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11065_00.jpg"
+   },
+   {
+    "id": 274,
+    "person": "street_tryon/validation/image/017098.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08043_00.jpg"
+   },
+   {
+    "id": 275,
+    "person": "street_tryon/validation/image/011037.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09865_00.jpg"
+   },
+   {
+    "id": 276,
+    "person": "street_tryon/validation/image/011037.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08595_00.jpg"
+   },
+   {
+    "id": 277,
+    "person": "street_tryon/validation/image/011037.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08031_00.jpg"
+   },
+   {
+    "id": 278,
+    "person": "street_tryon/validation/image/011037.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13818_00.jpg"
+   },
+   {
+    "id": 279,
+    "person": "street_tryon/validation/image/011037.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 280,
+    "person": "street_tryon/validation/image/015865.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12229_00.jpg"
+   },
+   {
+    "id": 281,
+    "person": "street_tryon/validation/image/015865.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 282,
+    "person": "street_tryon/validation/image/015865.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12455_00.jpg"
+   },
+   {
+    "id": 283,
+    "person": "street_tryon/validation/image/015865.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04284_00.jpg"
+   },
+   {
+    "id": 284,
+    "person": "street_tryon/validation/image/015865.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08056_00.jpg"
+   },
+   {
+    "id": 285,
+    "person": "street_tryon/validation/image/028210.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12455_00.jpg"
+   },
+   {
+    "id": 286,
+    "person": "street_tryon/validation/image/028210.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02845_00.jpg"
+   },
+   {
+    "id": 287,
+    "person": "street_tryon/validation/image/028210.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 288,
+    "person": "street_tryon/validation/image/028210.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 289,
+    "person": "street_tryon/validation/image/028210.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08043_00.jpg"
+   },
+   {
+    "id": 290,
+    "person": "street_tryon/validation/image/019839.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13292_00.jpg"
+   },
+   {
+    "id": 291,
+    "person": "street_tryon/validation/image/019839.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08056_00.jpg"
+   },
+   {
+    "id": 292,
+    "person": "street_tryon/validation/image/019839.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11145_00.jpg"
+   },
+   {
+    "id": 293,
+    "person": "street_tryon/validation/image/019839.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13698_00.jpg"
+   },
+   {
+    "id": 294,
+    "person": "street_tryon/validation/image/019839.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08137_00.jpg"
+   },
+   {
+    "id": 295,
+    "person": "street_tryon/validation/image/017981.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01749_00.jpg"
+   },
+   {
+    "id": 296,
+    "person": "street_tryon/validation/image/017981.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07258_00.jpg"
+   },
+   {
+    "id": 297,
+    "person": "street_tryon/validation/image/017981.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06929_00.jpg"
+   },
+   {
+    "id": 298,
+    "person": "street_tryon/validation/image/017981.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00408_00.jpg"
+   },
+   {
+    "id": 299,
+    "person": "street_tryon/validation/image/017981.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12884_00.jpg"
+   },
+   {
+    "id": 300,
+    "person": "street_tryon/validation/image/029903.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08056_00.jpg"
+   },
+   {
+    "id": 301,
+    "person": "street_tryon/validation/image/029903.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00561_00.jpg"
+   },
+   {
+    "id": 302,
+    "person": "street_tryon/validation/image/029903.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07849_00.jpg"
+   },
+   {
+    "id": 303,
+    "person": "street_tryon/validation/image/029903.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 304,
+    "person": "street_tryon/validation/image/029903.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08043_00.jpg"
+   },
+   {
+    "id": 305,
+    "person": "street_tryon/validation/image/013105.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08680_00.jpg"
+   },
+   {
+    "id": 306,
+    "person": "street_tryon/validation/image/013105.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09865_00.jpg"
+   },
+   {
+    "id": 307,
+    "person": "street_tryon/validation/image/013105.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04549_00.jpg"
+   },
+   {
+    "id": 308,
+    "person": "street_tryon/validation/image/013105.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12229_00.jpg"
+   },
+   {
+    "id": 309,
+    "person": "street_tryon/validation/image/013105.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03787_00.jpg"
+   },
+   {
+    "id": 310,
+    "person": "street_tryon/validation/image/021280.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00558_00.jpg"
+   },
+   {
+    "id": 311,
+    "person": "street_tryon/validation/image/021280.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12455_00.jpg"
+   },
+   {
+    "id": 312,
+    "person": "street_tryon/validation/image/021280.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13818_00.jpg"
+   },
+   {
+    "id": 313,
+    "person": "street_tryon/validation/image/021280.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00408_00.jpg"
+   },
+   {
+    "id": 314,
+    "person": "street_tryon/validation/image/021280.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 315,
+    "person": "street_tryon/validation/image/016305.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 316,
+    "person": "street_tryon/validation/image/016305.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04549_00.jpg"
+   },
+   {
+    "id": 317,
+    "person": "street_tryon/validation/image/016305.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00598_00.jpg"
+   },
+   {
+    "id": 318,
+    "person": "street_tryon/validation/image/016305.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 319,
+    "person": "street_tryon/validation/image/016305.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09665_00.jpg"
+   },
+   {
+    "id": 320,
+    "person": "street_tryon/validation/image/029473.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12884_00.jpg"
+   },
+   {
+    "id": 321,
+    "person": "street_tryon/validation/image/029473.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 322,
+    "person": "street_tryon/validation/image/029473.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13818_00.jpg"
+   },
+   {
+    "id": 323,
+    "person": "street_tryon/validation/image/029473.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12081_00.jpg"
+   },
+   {
+    "id": 324,
+    "person": "street_tryon/validation/image/029473.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12229_00.jpg"
+   },
+   {
+    "id": 325,
+    "person": "street_tryon/validation/image/016697.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04284_00.jpg"
+   },
+   {
+    "id": 326,
+    "person": "street_tryon/validation/image/016697.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06929_00.jpg"
+   },
+   {
+    "id": 327,
+    "person": "street_tryon/validation/image/016697.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03787_00.jpg"
+   },
+   {
+    "id": 328,
+    "person": "street_tryon/validation/image/016697.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10102_00.jpg"
+   },
+   {
+    "id": 329,
+    "person": "street_tryon/validation/image/016697.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12229_00.jpg"
+   },
+   {
+    "id": 330,
+    "person": "street_tryon/validation/image/029904.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11145_00.jpg"
+   },
+   {
+    "id": 331,
+    "person": "street_tryon/validation/image/029904.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01299_00.jpg"
+   },
+   {
+    "id": 332,
+    "person": "street_tryon/validation/image/029904.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12081_00.jpg"
+   },
+   {
+    "id": 333,
+    "person": "street_tryon/validation/image/029904.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08056_00.jpg"
+   },
+   {
+    "id": 334,
+    "person": "street_tryon/validation/image/029904.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13292_00.jpg"
+   },
+   {
+    "id": 335,
+    "person": "street_tryon/validation/image/023844.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00558_00.jpg"
+   },
+   {
+    "id": 336,
+    "person": "street_tryon/validation/image/023844.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08137_00.jpg"
+   },
+   {
+    "id": 337,
+    "person": "street_tryon/validation/image/023844.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01299_00.jpg"
+   },
+   {
+    "id": 338,
+    "person": "street_tryon/validation/image/023844.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 339,
+    "person": "street_tryon/validation/image/023844.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13292_00.jpg"
+   },
+   {
+    "id": 340,
+    "person": "street_tryon/validation/image/029018.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 341,
+    "person": "street_tryon/validation/image/029018.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00558_00.jpg"
+   },
+   {
+    "id": 342,
+    "person": "street_tryon/validation/image/029018.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04284_00.jpg"
+   },
+   {
+    "id": 343,
+    "person": "street_tryon/validation/image/029018.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 344,
+    "person": "street_tryon/validation/image/029018.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00130_00.jpg"
+   },
+   {
+    "id": 345,
+    "person": "street_tryon/validation/image/031829.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 346,
+    "person": "street_tryon/validation/image/031829.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02684_00.jpg"
+   },
+   {
+    "id": 347,
+    "person": "street_tryon/validation/image/031829.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00561_00.jpg"
+   },
+   {
+    "id": 348,
+    "person": "street_tryon/validation/image/031829.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13818_00.jpg"
+   },
+   {
+    "id": 349,
+    "person": "street_tryon/validation/image/031829.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 350,
+    "person": "street_tryon/validation/image/028259.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00130_00.jpg"
+   },
+   {
+    "id": 351,
+    "person": "street_tryon/validation/image/028259.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08137_00.jpg"
+   },
+   {
+    "id": 352,
+    "person": "street_tryon/validation/image/028259.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06929_00.jpg"
+   },
+   {
+    "id": 353,
+    "person": "street_tryon/validation/image/028259.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13698_00.jpg"
+   },
+   {
+    "id": 354,
+    "person": "street_tryon/validation/image/028259.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 355,
+    "person": "street_tryon/validation/image/029122.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12081_00.jpg"
+   },
+   {
+    "id": 356,
+    "person": "street_tryon/validation/image/029122.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 357,
+    "person": "street_tryon/validation/image/029122.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05623_00.jpg"
+   },
+   {
+    "id": 358,
+    "person": "street_tryon/validation/image/029122.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08031_00.jpg"
+   },
+   {
+    "id": 359,
+    "person": "street_tryon/validation/image/029122.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04530_00.jpg"
+   },
+   {
+    "id": 360,
+    "person": "street_tryon/validation/image/017578.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10102_00.jpg"
+   },
+   {
+    "id": 361,
+    "person": "street_tryon/validation/image/017578.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01749_00.jpg"
+   },
+   {
+    "id": 362,
+    "person": "street_tryon/validation/image/017578.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14354_00.jpg"
+   },
+   {
+    "id": 363,
+    "person": "street_tryon/validation/image/017578.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09865_00.jpg"
+   },
+   {
+    "id": 364,
+    "person": "street_tryon/validation/image/017578.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04530_00.jpg"
+   },
+   {
+    "id": 365,
+    "person": "street_tryon/validation/image/030301.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08031_00.jpg"
+   },
+   {
+    "id": 366,
+    "person": "street_tryon/validation/image/030301.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 367,
+    "person": "street_tryon/validation/image/030301.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 368,
+    "person": "street_tryon/validation/image/030301.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12455_00.jpg"
+   },
+   {
+    "id": 369,
+    "person": "street_tryon/validation/image/030301.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01749_00.jpg"
+   },
+   {
+    "id": 370,
+    "person": "street_tryon/validation/image/029230.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00598_00.jpg"
+   },
+   {
+    "id": 371,
+    "person": "street_tryon/validation/image/029230.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 372,
+    "person": "street_tryon/validation/image/029230.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11065_00.jpg"
+   },
+   {
+    "id": 373,
+    "person": "street_tryon/validation/image/029230.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04284_00.jpg"
+   },
+   {
+    "id": 374,
+    "person": "street_tryon/validation/image/029230.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 375,
+    "person": "street_tryon/validation/image/021640.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12081_00.jpg"
+   },
+   {
+    "id": 376,
+    "person": "street_tryon/validation/image/021640.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10102_00.jpg"
+   },
+   {
+    "id": 377,
+    "person": "street_tryon/validation/image/021640.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11145_00.jpg"
+   },
+   {
+    "id": 378,
+    "person": "street_tryon/validation/image/021640.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00408_00.jpg"
+   },
+   {
+    "id": 379,
+    "person": "street_tryon/validation/image/021640.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05362_00.jpg"
+   },
+   {
+    "id": 380,
+    "person": "street_tryon/validation/image/021161.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00598_00.jpg"
+   },
+   {
+    "id": 381,
+    "person": "street_tryon/validation/image/021161.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09665_00.jpg"
+   },
+   {
+    "id": 382,
+    "person": "street_tryon/validation/image/021161.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08595_00.jpg"
+   },
+   {
+    "id": 383,
+    "person": "street_tryon/validation/image/021161.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01749_00.jpg"
+   },
+   {
+    "id": 384,
+    "person": "street_tryon/validation/image/021161.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12884_00.jpg"
+   },
+   {
+    "id": 385,
+    "person": "street_tryon/validation/image/022434.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 386,
+    "person": "street_tryon/validation/image/022434.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08031_00.jpg"
+   },
+   {
+    "id": 387,
+    "person": "street_tryon/validation/image/022434.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08680_00.jpg"
+   },
+   {
+    "id": 388,
+    "person": "street_tryon/validation/image/022434.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07258_00.jpg"
+   },
+   {
+    "id": 389,
+    "person": "street_tryon/validation/image/022434.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02684_00.jpg"
+   },
+   {
+    "id": 390,
+    "person": "street_tryon/validation/image/030892.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09008_00.jpg"
+   },
+   {
+    "id": 391,
+    "person": "street_tryon/validation/image/030892.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11666_00.jpg"
+   },
+   {
+    "id": 392,
+    "person": "street_tryon/validation/image/030892.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 393,
+    "person": "street_tryon/validation/image/030892.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 394,
+    "person": "street_tryon/validation/image/030892.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13698_00.jpg"
+   },
+   {
+    "id": 395,
+    "person": "street_tryon/validation/image/020927.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13818_00.jpg"
+   },
+   {
+    "id": 396,
+    "person": "street_tryon/validation/image/020927.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 397,
+    "person": "street_tryon/validation/image/020927.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08680_00.jpg"
+   },
+   {
+    "id": 398,
+    "person": "street_tryon/validation/image/020927.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/06156_00.jpg"
+   },
+   {
+    "id": 399,
+    "person": "street_tryon/validation/image/020927.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 400,
+    "person": "street_tryon/validation/image/022307.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11065_00.jpg"
+   },
+   {
+    "id": 401,
+    "person": "street_tryon/validation/image/022307.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11907_00.jpg"
+   },
+   {
+    "id": 402,
+    "person": "street_tryon/validation/image/022307.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12455_00.jpg"
+   },
+   {
+    "id": 403,
+    "person": "street_tryon/validation/image/022307.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13818_00.jpg"
+   },
+   {
+    "id": 404,
+    "person": "street_tryon/validation/image/022307.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 405,
+    "person": "street_tryon/validation/image/028896.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 406,
+    "person": "street_tryon/validation/image/028896.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00408_00.jpg"
+   },
+   {
+    "id": 407,
+    "person": "street_tryon/validation/image/028896.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01299_00.jpg"
+   },
+   {
+    "id": 408,
+    "person": "street_tryon/validation/image/028896.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13698_00.jpg"
+   },
+   {
+    "id": 409,
+    "person": "street_tryon/validation/image/028896.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12229_00.jpg"
+   },
+   {
+    "id": 410,
+    "person": "street_tryon/validation/image/014372.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08658_00.jpg"
+   },
+   {
+    "id": 411,
+    "person": "street_tryon/validation/image/014372.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02845_00.jpg"
+   },
+   {
+    "id": 412,
+    "person": "street_tryon/validation/image/014372.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09865_00.jpg"
+   },
+   {
+    "id": 413,
+    "person": "street_tryon/validation/image/014372.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04549_00.jpg"
+   },
+   {
+    "id": 414,
+    "person": "street_tryon/validation/image/014372.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11065_00.jpg"
+   },
+   {
+    "id": 415,
+    "person": "street_tryon/validation/image/022744.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08595_00.jpg"
+   },
+   {
+    "id": 416,
+    "person": "street_tryon/validation/image/022744.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11065_00.jpg"
+   },
+   {
+    "id": 417,
+    "person": "street_tryon/validation/image/022744.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08031_00.jpg"
+   },
+   {
+    "id": 418,
+    "person": "street_tryon/validation/image/022744.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12081_00.jpg"
+   },
+   {
+    "id": 419,
+    "person": "street_tryon/validation/image/022744.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08056_00.jpg"
+   },
+   {
+    "id": 420,
+    "person": "street_tryon/validation/image/020727.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00408_00.jpg"
+   },
+   {
+    "id": 421,
+    "person": "street_tryon/validation/image/020727.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 422,
+    "person": "street_tryon/validation/image/020727.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00561_00.jpg"
+   },
+   {
+    "id": 423,
+    "person": "street_tryon/validation/image/020727.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07849_00.jpg"
+   },
+   {
+    "id": 424,
+    "person": "street_tryon/validation/image/020727.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 425,
+    "person": "street_tryon/validation/image/022096.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02845_00.jpg"
+   },
+   {
+    "id": 426,
+    "person": "street_tryon/validation/image/022096.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12455_00.jpg"
+   },
+   {
+    "id": 427,
+    "person": "street_tryon/validation/image/022096.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09665_00.jpg"
+   },
+   {
+    "id": 428,
+    "person": "street_tryon/validation/image/022096.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 429,
+    "person": "street_tryon/validation/image/022096.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08031_00.jpg"
+   },
+   {
+    "id": 430,
+    "person": "street_tryon/validation/image/024583.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 431,
+    "person": "street_tryon/validation/image/024583.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08658_00.jpg"
+   },
+   {
+    "id": 432,
+    "person": "street_tryon/validation/image/024583.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 433,
+    "person": "street_tryon/validation/image/024583.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11065_00.jpg"
+   },
+   {
+    "id": 434,
+    "person": "street_tryon/validation/image/024583.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07849_00.jpg"
+   },
+   {
+    "id": 435,
+    "person": "street_tryon/validation/image/023932.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10046_00.jpg"
+   },
+   {
+    "id": 436,
+    "person": "street_tryon/validation/image/023932.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07258_00.jpg"
+   },
+   {
+    "id": 437,
+    "person": "street_tryon/validation/image/023932.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12229_00.jpg"
+   },
+   {
+    "id": 438,
+    "person": "street_tryon/validation/image/023932.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09665_00.jpg"
+   },
+   {
+    "id": 439,
+    "person": "street_tryon/validation/image/023932.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03787_00.jpg"
+   },
+   {
+    "id": 440,
+    "person": "street_tryon/validation/image/014535.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11907_00.jpg"
+   },
+   {
+    "id": 441,
+    "person": "street_tryon/validation/image/014535.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08043_00.jpg"
+   },
+   {
+    "id": 442,
+    "person": "street_tryon/validation/image/014535.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 443,
+    "person": "street_tryon/validation/image/014535.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05362_00.jpg"
+   },
+   {
+    "id": 444,
+    "person": "street_tryon/validation/image/014535.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08031_00.jpg"
+   },
+   {
+    "id": 445,
+    "person": "street_tryon/validation/image/016948.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04530_00.jpg"
+   },
+   {
+    "id": 446,
+    "person": "street_tryon/validation/image/016948.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09665_00.jpg"
+   },
+   {
+    "id": 447,
+    "person": "street_tryon/validation/image/016948.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11301_00.jpg"
+   },
+   {
+    "id": 448,
+    "person": "street_tryon/validation/image/016948.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08595_00.jpg"
+   },
+   {
+    "id": 449,
+    "person": "street_tryon/validation/image/016948.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12455_00.jpg"
+   },
+   {
+    "id": 450,
+    "person": "street_tryon/validation/image/017249.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09551_00.jpg"
+   },
+   {
+    "id": 451,
+    "person": "street_tryon/validation/image/017249.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04549_00.jpg"
+   },
+   {
+    "id": 452,
+    "person": "street_tryon/validation/image/017249.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08137_00.jpg"
+   },
+   {
+    "id": 453,
+    "person": "street_tryon/validation/image/017249.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01749_00.jpg"
+   },
+   {
+    "id": 454,
+    "person": "street_tryon/validation/image/017249.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 455,
+    "person": "street_tryon/validation/image/020604.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07849_00.jpg"
+   },
+   {
+    "id": 456,
+    "person": "street_tryon/validation/image/020604.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13818_00.jpg"
+   },
+   {
+    "id": 457,
+    "person": "street_tryon/validation/image/020604.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12884_00.jpg"
+   },
+   {
+    "id": 458,
+    "person": "street_tryon/validation/image/020604.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 459,
+    "person": "street_tryon/validation/image/020604.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05623_00.jpg"
+   },
+   {
+    "id": 460,
+    "person": "street_tryon/validation/image/026551.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04530_00.jpg"
+   },
+   {
+    "id": 461,
+    "person": "street_tryon/validation/image/026551.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11065_00.jpg"
+   },
+   {
+    "id": 462,
+    "person": "street_tryon/validation/image/026551.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01044_00.jpg"
+   },
+   {
+    "id": 463,
+    "person": "street_tryon/validation/image/026551.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/12884_00.jpg"
+   },
+   {
+    "id": 464,
+    "person": "street_tryon/validation/image/026551.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10046_00.jpg"
+   },
+   {
+    "id": 465,
+    "person": "street_tryon/validation/image/017323.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 466,
+    "person": "street_tryon/validation/image/017323.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10102_00.jpg"
+   },
+   {
+    "id": 467,
+    "person": "street_tryon/validation/image/017323.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07258_00.jpg"
+   },
+   {
+    "id": 468,
+    "person": "street_tryon/validation/image/017323.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08864_00.jpg"
+   },
+   {
+    "id": 469,
+    "person": "street_tryon/validation/image/017323.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08658_00.jpg"
+   },
+   {
+    "id": 470,
+    "person": "street_tryon/validation/image/019632.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00558_00.jpg"
+   },
+   {
+    "id": 471,
+    "person": "street_tryon/validation/image/019632.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10046_00.jpg"
+   },
+   {
+    "id": 472,
+    "person": "street_tryon/validation/image/019632.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08056_00.jpg"
+   },
+   {
+    "id": 473,
+    "person": "street_tryon/validation/image/019632.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/05362_00.jpg"
+   },
+   {
+    "id": 474,
+    "person": "street_tryon/validation/image/019632.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08031_00.jpg"
+   },
+   {
+    "id": 475,
+    "person": "street_tryon/validation/image/013866.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04284_00.jpg"
+   },
+   {
+    "id": 476,
+    "person": "street_tryon/validation/image/013866.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10102_00.jpg"
+   },
+   {
+    "id": 477,
+    "person": "street_tryon/validation/image/013866.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03787_00.jpg"
+   },
+   {
+    "id": 478,
+    "person": "street_tryon/validation/image/013866.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08358_00.jpg"
+   },
+   {
+    "id": 479,
+    "person": "street_tryon/validation/image/013866.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02845_00.jpg"
+   },
+   {
+    "id": 480,
+    "person": "street_tryon/validation/image/027752.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/10046_00.jpg"
+   },
+   {
+    "id": 481,
+    "person": "street_tryon/validation/image/027752.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/01749_00.jpg"
+   },
+   {
+    "id": 482,
+    "person": "street_tryon/validation/image/027752.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00561_00.jpg"
+   },
+   {
+    "id": 483,
+    "person": "street_tryon/validation/image/027752.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07849_00.jpg"
+   },
+   {
+    "id": 484,
+    "person": "street_tryon/validation/image/027752.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/03451_00.jpg"
+   },
+   {
+    "id": 485,
+    "person": "street_tryon/validation/image/027331.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04284_00.jpg"
+   },
+   {
+    "id": 486,
+    "person": "street_tryon/validation/image/027331.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/11907_00.jpg"
+   },
+   {
+    "id": 487,
+    "person": "street_tryon/validation/image/027331.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09665_00.jpg"
+   },
+   {
+    "id": 488,
+    "person": "street_tryon/validation/image/027331.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08137_00.jpg"
+   },
+   {
+    "id": 489,
+    "person": "street_tryon/validation/image/027331.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/04530_00.jpg"
+   },
+   {
+    "id": 490,
+    "person": "street_tryon/validation/image/024431.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14354_00.jpg"
+   },
+   {
+    "id": 491,
+    "person": "street_tryon/validation/image/024431.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/13818_00.jpg"
+   },
+   {
+    "id": 492,
+    "person": "street_tryon/validation/image/024431.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/02684_00.jpg"
+   },
+   {
+    "id": 493,
+    "person": "street_tryon/validation/image/024431.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/14018_00.jpg"
+   },
+   {
+    "id": 494,
+    "person": "street_tryon/validation/image/024431.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08595_00.jpg"
+   },
+   {
+    "id": 495,
+    "person": "street_tryon/validation/image/029948.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/09551_00.jpg"
+   },
+   {
+    "id": 496,
+    "person": "street_tryon/validation/image/029948.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/07849_00.jpg"
+   },
+   {
+    "id": 497,
+    "person": "street_tryon/validation/image/029948.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08031_00.jpg"
+   },
+   {
+    "id": 498,
+    "person": "street_tryon/validation/image/029948.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/00561_00.jpg"
+   },
+   {
+    "id": 499,
+    "person": "street_tryon/validation/image/029948.jpg",
+    "cloth": "zalando-hd-resized/train/cloth/08043_00.jpg"
+   }
+  ]
+ }
+}
