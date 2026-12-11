@@ -49,14 +49,14 @@ for s in ["studio", "wild", "all"]:
     print(f"- chi-square ({s}): {c.statistic:.3f}, p = {c.pvalue:.2g}")
 
 # ------------------------------------------------------------------ participant-level analysis
-# Per-participant preference rates over the answered questions; one-sided Wilcoxon signed-rank test on
+# Per-participant preference rates over the answered questions; two-sided Wilcoxon signed-rank test on
 # the per-participant difference LoRA - IDM-VTON (zero differences excluded); 95% CI of the pooled LoRA
 # preference rate by resampling participants with replacement (10,000 resamples).
 for s in ["wild", "studio", "all"]:
     d = long if s == "all" else long[long.split == s]
     rates = d.groupby(level=0).choice.apply(lambda c: pd.Series({m: (c == m).mean() for m in METHODS})).unstack()
     lora, idm = rates["lora_new"].to_numpy(), rates["idmvton"].to_numpy()
-    p = wilcoxon(lora - idm, alternative="greater").pvalue
+    p = wilcoxon(lora - idm).pvalue
     rng = np.random.default_rng(0)
     pids = rates.index.to_numpy()
     for _ in range(10000):          # kept so that the random stream matches the analysis in the paper
@@ -69,7 +69,7 @@ for s in ["wild", "studio", "all"]:
         bs.append(n_lora[sp].sum() / n_ans[sp].sum())
     lo, hi = np.percentile(100 * np.array(bs), [2.5, 97.5])
     print(f"- {s}: {int((lora > idm).sum())}/{len(lora)} participants chose the LoRA more often than IDM-VTON "
-          f"(ties {int((lora == idm).sum())}); one-sided Wilcoxon p = {p:.2g}; "
+          f"(ties {int((lora == idm).sum())}); two-sided Wilcoxon p = {p:.2g}; "
           f"95% CI of the LoRA preference rate {lo:.1f}-{hi:.1f}%")
 
 # ------------------------------------------------------------------ Table 6: metric-human agreement
